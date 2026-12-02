@@ -79,6 +79,11 @@ export const WALLET_TYPES = Object.freeze({
   CREDITS: 'CREDITS',
 })
 
+export const PAYMENT_MODES = Object.freeze({
+  PREPAID: "PREPAID",
+  COD: "COD",
+})
+
 export const Admincards = [
   {
     id: '1',

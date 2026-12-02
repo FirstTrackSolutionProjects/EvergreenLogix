@@ -32,6 +32,7 @@ import { DOMESTIC_ORDER_STATUS_ENUMS } from "@/Constants";
 
 import WarehouseSelect from "./UiComponents/WarehouseSelect";
 import TrackingShareDialog from './TrackingShareDialog';
+import { PAYMENT_MODES } from "../Constants";
 
 const API_URL = import.meta.env.VITE_APP_API_URL
 const ManageForm = ({ isManage, setIsManage, shipment, isShipped }) => {
@@ -432,9 +433,8 @@ const ManageForm = ({ isManage, setIsManage, shipment, isShipped }) => {
                 size="small"
                 label="Payment Method"
               >
-                <MenuItem value="COD">COD</MenuItem>
-                <MenuItem value="Pre-paid">Prepaid</MenuItem>
-                <MenuItem value="topay">To Pay</MenuItem>
+                <MenuItem value={PAYMENT_MODES.COD}>COD</MenuItem>
+                <MenuItem value={PAYMENT_MODES.PREPAID}>Prepaid</MenuItem>
               </Select>
             </FormControl>
              <FormControl sx={{ minWidth: 300, flex: 1 }}>
@@ -1149,9 +1149,9 @@ const OrderDetailsDialog = ({ isOpen, onClose, orderId, shipment }) => {
                   </Box>
                   <Box>
                     <Typography variant="caption" color="text.secondary" fontWeight="600" display="block">Payment Mode</Typography>
-                    <Typography variant="body2" fontWeight="700" color={shipment.pay_method === "COD" ? "error.main" : "success.main"} sx={{ fontSize: {xs: '0.8rem', sm: '0.875rem'} }}>
+                    <Typography variant="body2" fontWeight="700" color={shipment.pay_method === PAYMENT_MODES.COD ? "error.main" : "success.main"} sx={{ fontSize: {xs: '0.8rem', sm: '0.875rem'} }}>
                       {shipment.pay_method} 
-                      {shipment.pay_method === "COD" && <span> (₹{parseInt(shipment.cod_amount)})</span>}
+                      {shipment.pay_method === PAYMENT_MODES.COD && <span> (₹{parseInt(shipment.cod_amount)})</span>}
                     </Typography>
                   </Box>
                   <Box>
