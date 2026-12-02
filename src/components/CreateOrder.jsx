@@ -13,6 +13,7 @@ import {
   uploadInvoiceToS3PostService,
   getInvoiceAutoFillStatusService,
 } from '../services/invoiceAutoFillServices/invoiceAutoFillService';
+import { PAYMENT_MODES } from '../Constants';
 const API_URL = import.meta.env.VITE_APP_API_URL
 
 const getTodaysDate = () => {
@@ -55,7 +56,7 @@ const schema = z.object({
   }).min(1, "Pickup Warehouse Name is required"),
   // order: z.string().min(1, "Order ID is required"),
   // date: z.string().regex(/^\d{2}\/\d{2}\/\d{4}$/, "Invalid date format (DD/MM/YYYY)"),
-  payMode: z.enum(['COD', 'Pre-paid', 'topay']),
+  payMode: z.enum(Object.values(PAYMENT_MODES)),
   name: z.string().min(1, "Consignee's name is required"),
   email: z.string().email("Invalid email address").or(z.literal("")),
   phone: z.string().regex(/^\d{10}$/, "Invalid phone number"),
@@ -126,10 +127,10 @@ const schema = z.object({
 }).refine((data) => ((data.shipmentValue < 50000) || Boolean(data.ewaybill?.trim())), {
   message: "Ewaybill is required for shipment value of at least 50000",
   path: ["ewaybill"],
-}).refine((data) => !(data.payMode === 'COD' && (!data.cod || data.cod <= 0)), {
+}).refine((data) => !(data.payMode === PAYMENT_MODES.COD && (!data.cod || data.cod <= 0)), {
   message: "COD amount must be greater than 0 for COD orders",
   path: ["cod"],
-}).refine((data) => !(data.payMode === 'Pre-paid' && data.cod > 0), {
+}).refine((data) => !(data.payMode === PAYMENT_MODES.PREPAID && data.cod > 0), {
   message: "COD amount must be 0 for Prepaid orders",
   path: ["cod"],
 }).superRefine((data, ctx) => {
@@ -162,7 +163,7 @@ const FullDetails = () => {
     defaultValues: {
       pickupDate: getTodaysDate(),
       pickupTime: getPickupTime(),
-      payMode: 'Pre-paid',
+      payMode: PAYMENT_MODES.PREPAID,
       postcode: '',
       Bpostcode: '',
       same: true,
@@ -585,9 +586,8 @@ const FullDetails = () => {
                 id="payMode"
                 {...register("payMode")}
               >
-                <option value="COD">COD</option>
-                <option value="Pre-paid">Prepaid</option>
-                {/* <option value="topay">To Pay</option> */}
+                <option value={PAYMENT_MODES.COD}>COD</option>
+                <option value={PAYMENT_MODES.PREPAID}>Prepaid</option>
               </select>
               {errors.payMode && <span className='text-red-500 text-sm'>{errors.payMode.message}</span>}
             </div>
@@ -971,7 +971,7 @@ const FullDetails = () => {
             </div> */}
             <div className="space-y-2">
               <label className="text-sm font-medium text-gray-700" htmlFor="cod">COD Amount</label>
-              <input className="w-full border border-gray-300 py-2 px-4 rounded-lg focus:ring-2 focus:ring-blue-500" type="number" min={watch("payMode") == "Pre-paid" ? 0 : 1} id="cod" {...register("cod")} />
+              <input className="w-full border border-gray-300 py-2 px-4 rounded-lg focus:ring-2 focus:ring-blue-500" type="number" min={watch("payMode") == PAYMENT_MODES.PREPAID ? 0 : 1} id="cod" {...register("cod")} />
             </div>
             <div className="space-y-2">
               <label className="text-sm font-medium text-gray-700" htmlFor="customer_reference_number">Customer Ref No.</label>

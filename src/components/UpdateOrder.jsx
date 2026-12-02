@@ -40,6 +40,7 @@ import getB2CBulkShipmentPriceStatusService from "@/services/bulkServices/get_ba
 import shipB2CBulkShipmentService from "@/services/bulkServices/ship_batch.bulk.service";
 import getShipB2CBulkShipmentStatusService from "@/services/bulkServices/get_ship_batch_status.bulk.service";
 import { PDFDocument } from "pdf-lib";
+import { PAYMENT_MODES } from "../Constants";
 
 const API_URL = import.meta.env.VITE_APP_API_URL
 
@@ -362,11 +363,11 @@ const ManageForm = ({ isManage, setIsManage, shipment, isShipped, fetchData }) =
     const istDate = new Date(now.getTime() + (now.getTimezoneOffset() * 60 * 1000) + istOffset);
 
     // COD validation
-    if (formData.payMode === 'COD' && (!formData.cod || parseFloat(formData.cod) <= 0)) {
+    if (formData.payMode === PAYMENT_MODES.COD && (!formData.cod || parseFloat(formData.cod) <= 0)) {
       toast.error('COD amount must be greater than 0 for COD orders');
       return;
     }
-    if (formData.payMode === 'Pre-paid' && parseFloat(formData.cod) > 0) {
+    if (formData.payMode === PAYMENT_MODES.PREPAID && parseFloat(formData.cod) > 0) {
       toast.error('COD amount must be 0 for Prepaid orders');
       return;
     }
@@ -512,8 +513,8 @@ const ManageForm = ({ isManage, setIsManage, shipment, isShipped, fetchData }) =
                 size="small"
                 label="Payment Method"
               >
-                <MenuItem value="COD">COD</MenuItem>
-                <MenuItem value="Pre-paid">Prepaid</MenuItem>
+                <MenuItem value={PAYMENT_MODES.COD}>COD</MenuItem>
+                <MenuItem value={PAYMENT_MODES.PREPAID}>Prepaid</MenuItem>
                 {/* <MenuItem value="topay">To Pay</MenuItem> */}
               </Select>
             </FormControl>
@@ -1110,7 +1111,7 @@ const ShipList = ({ shipment, isShipOpen, setIsShipOpen, setIsShipped, getParcel
         status: "Delivered",
         origin: shipment.pin,
         dest: shipment.shipping_postcode,
-        payMode: shipment.pay_method == "topay" ? "COD" : shipment.pay_method,
+        payMode: shipment.pay_method,
         codAmount: shipment.cod_amount,
         volume,
         weight,
@@ -1130,7 +1131,7 @@ const ShipList = ({ shipment, isShipOpen, setIsShipOpen, setIsShipped, getParcel
           status: "Delivered",
           origin: shipment.pin,
           dest: shipment.shipping_postcode,
-          payMode: shipment.pay_method == "topay" ? "COD" : shipment.pay_method,
+          payMode: shipment.pay_method,
           codAmount: shipment.cod_amount,
           volume,
           weight,
@@ -1787,9 +1788,9 @@ const OrderDetailsDialog = ({ isOpen, onClose, orderId, shipment }) => {
                   </Box>
                   <Box>
                     <Typography variant="caption" color="text.secondary" fontWeight="600" display="block">Payment Mode</Typography>
-                    <Typography variant="body2" fontWeight="700" color={shipment.pay_method === "COD" ? "error.main" : "success.main"} sx={{ fontSize: { xs: '0.8rem', sm: '0.875rem' } }}>
+                    <Typography variant="body2" fontWeight="700" color={shipment.pay_method === PAYMENT_MODES.COD ? "error.main" : "success.main"} sx={{ fontSize: { xs: '0.8rem', sm: '0.875rem' } }}>
                       {shipment.pay_method}
-                      {shipment.pay_method === "COD" && <span> (₹{parseInt(shipment.cod_amount)})</span>}
+                      {shipment.pay_method === PAYMENT_MODES.COD && <span> (₹{parseInt(shipment.cod_amount)})</span>}
                     </Typography>
                   </Box>
                   <Box>
@@ -2440,7 +2441,7 @@ const Listing = ({ step, setStep }) => {
           <Box sx={{ whiteSpace: 'normal', lineHeight: 1.5, display: 'flex', flexDirection: 'column', justifyContent: 'center', height: 80 }}>
             {isShipped ? (
               <>
-                <div>Pay Method: {params.row.pay_method} {params.row.pay_method === "COD" ? ` - ₹${parseInt(params.row.cod_amount)}` : ''}</div>
+                <div>Pay Method: {params.row.pay_method} {params.row.pay_method === PAYMENT_MODES.CODOD ? ` - ₹${parseInt(params.row.cod_amount)}` : ''}</div>
                 <div>{`${params.row.service_name}${params.row.public_vendor_service_name ? ` - ${params.row.public_vendor_service_name}` : ''}`}</div>
                 {params.row.awb && <div>AWB: {params.row.awb}</div>}
                 {params.row.lrn && <div>LRN: {params.row.lrn}</div>}

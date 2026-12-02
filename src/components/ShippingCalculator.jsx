@@ -1,6 +1,7 @@
 // src/components/ShippingCalculator.jsx
 import React, { useState } from "react";
 import { Plus, X, Calculator, Package, MapPin, DollarSign, Truck, Send } from "lucide-react";
+import { PAYMENT_MODES } from "../Constants";
 
 const ShippingCalculator = () => {
   const [boxes, setBoxes] = useState([
@@ -113,16 +114,16 @@ const ShippingCalculator = () => {
                     className="w-full border border-gray-300 rounded-xl px-4 py-3 focus:ring-2 focus:ring-emerald-500 focus:border-transparent outline-none transition-all duration-200 bg-white appearance-none"
                     onChange={(e) => {
                       const codContainer = document.getElementById('cod-amount-container');
-                      if (e.target.value === 'COD') {
+                      if (e.target.value === PAYMENT_MODES.COD) {
                         codContainer.style.display = 'block';
                       } else {
                         codContainer.style.display = 'none';
                       }
                     }}
                   >
-                    <option>Pre-paid</option>
-                    <option>COD</option>
-                    <option>Pickup</option>
+                    <option value={PAYMENT_MODES.PREPAID}>Prepaid</option>
+                    <option value={PAYMENT_MODES.COD}>COD</option>
+                    {/* <option>Pickup</option> */}
                   </select>
                 </div>
                 <div className="relative">

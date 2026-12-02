@@ -3,6 +3,7 @@ import React, { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
 import { Check, Calculator, Package, MapPin, DollarSign, Truck, Send, Plus, X, Clock, Globe, Shield, Sparkles } from "lucide-react";
 import { toast } from "react-toastify";
+import { PAYMENT_MODES } from "../Constants";
 
 const API_URL = import.meta.env.VITE_APP_API_URL;
 
@@ -157,7 +158,7 @@ const Pricing = () => {
     status: 'Delivered',
     origin: '',
     dest: '',
-    payMode: 'Pre-paid',
+    payMode: PAYMENT_MODES.PREPAID,
     codAmount: 0,
     invoiceAmount: 0,
     isB2B: false,
@@ -213,7 +214,7 @@ const Pricing = () => {
       toast.error('Invoice Amount must be at least 1 for B2B shipments.');
       isValid = false;
     }
-    if (formData.payMode === 'COD' && formData.codAmount < 1) {
+    if (formData.payMode === PAYMENT_MODES.COD && formData.codAmount < 1) {
       toast.error('COD Amount must be at least 1 for COD shipments.');
       isValid = false;
     }
@@ -327,13 +328,13 @@ const Pricing = () => {
                       <Field 
                         label="Payment Mode" 
                         type="select" 
-                        options={["Pre-paid", "COD", "Pickup"]} 
+                        options={Object.values(PAYMENT_MODES)} 
                         icon={DollarSign}
                         name="payMode"
                         value={formData.payMode}
                         onChange={handleChange}
                       />
-                      {formData.payMode === 'COD' && (
+                      {formData.payMode === PAYMENT_MODES.COD && (
                         <Field 
                           label="COD Amount" 
                           placeholder="0" 

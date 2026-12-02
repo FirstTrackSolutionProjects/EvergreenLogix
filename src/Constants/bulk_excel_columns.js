@@ -1,8 +1,9 @@
 import z from "zod";
+import { PAYMENT_MODES } from ".";
 
 const COLUMN_NAME_TO_EXCEL_MAP = Object.freeze({
   CUSTOMER_REF: 'Customer Reference Number',
-  PAYMENT_MODE: '*Payment Mode (cod/pre-paid)',
+  PAYMENT_MODE: '*Payment Mode (cod/prepaid)',
   COD_AMOUNT: 'COD Amount',
   SHIPPING_TYPE: '*Shipping Type (surface/express)',
   CUSTOMER_NAME: '*Customer Name',
@@ -58,10 +59,6 @@ const SHIPPING_ADDRESS_TYPE_ENUM_DB = {
   "HOME": "home",
   "OFFICE": "office"
 }
-const PAYMENT_MODE_ENUM_DB = {
-  "PREPAID": "Pre-paid",
-  "COD": "COD"
-}
 
 const excelValidationSchema = z.object({
   [COLUMN_NAME_MAP.CUSTOMER_REF]: z.string({
@@ -86,14 +83,14 @@ const excelValidationSchema = z.object({
       if (typeof value !== 'string') return undefined;
       return value.toUpperCase();
     },
-    z.enum(Object.keys(PAYMENT_MODE_ENUM_DB), {
+    z.enum(Object.keys(PAYMENT_MODES), {
       error: (issue) => {
         if (issue.code === 'invalid_value') {
-          return `Payment Mode must be ${Object.keys(PAYMENT_MODE_ENUM_DB).join(' or ')}`;
+          return `Payment Mode must be ${Object.keys(PAYMENT_MODES).join(' or ')}`;
         }
       }
     })
-  ).transform((value) => PAYMENT_MODE_ENUM_DB[value]),
+  ).transform((value) => PAYMENT_MODES[value]),
   [COLUMN_NAME_MAP.COD_AMOUNT]: z.coerce.number({
     error: (issue) => {
       if (issue.code === 'invalid_type') {
@@ -488,7 +485,7 @@ const excelValidationSchema = z.object({
 }).refine((data) => {
   const CODAmount = data[COLUMN_NAME_MAP.COD_AMOUNT];
   const paymentMode = data[COLUMN_NAME_MAP.PAYMENT_MODE];
-  if (paymentMode.toUpperCase() === PAYMENT_MODE_ENUM_DB.COD && CODAmount <= 0) {
+  if (paymentMode.toUpperCase() === PAYMENT_MODES.COD && CODAmount <= 0) {
     return false;
   }
   return true;
@@ -522,7 +519,7 @@ const SAMPLE_DATA = [
     [COLUMN_NAME_MAP.PICKUP_DATE]: '2024-06-20',
     [COLUMN_NAME_MAP.PICKUP_TIME]: '10:00',
     [COLUMN_NAME_MAP.CUSTOMER_REF]: 'CUSTREF1',
-    [COLUMN_NAME_MAP.PAYMENT_MODE]: 'cod',
+    [COLUMN_NAME_MAP.PAYMENT_MODE]: PAYMENT_MODES.COD,
     [COLUMN_NAME_MAP.COD_AMOUNT]: 1500,
     [COLUMN_NAME_MAP.SHIPPING_TYPE]: 'express',
     [COLUMN_NAME_MAP.CUSTOMER_NAME]: 'Anil Kumar',
@@ -547,7 +544,7 @@ const SAMPLE_DATA = [
     [COLUMN_NAME_MAP.PICKUP_DATE]: '2024-06-19',
     [COLUMN_NAME_MAP.PICKUP_TIME]: '14:00',
     [COLUMN_NAME_MAP.CUSTOMER_REF]: 'CUSTREF1',
-    [COLUMN_NAME_MAP.PAYMENT_MODE]: 'Prepaid',
+    [COLUMN_NAME_MAP.PAYMENT_MODE]: PAYMENT_MODES.PREPAID,
     [COLUMN_NAME_MAP.COD_AMOUNT]: 0,
     [COLUMN_NAME_MAP.SHIPPING_TYPE]: 'surface',
     [COLUMN_NAME_MAP.CUSTOMER_NAME]: 'Anil Kumar',

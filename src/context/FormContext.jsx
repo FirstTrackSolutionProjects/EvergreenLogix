@@ -3,6 +3,7 @@ import { toast } from 'react-toastify';
 import { useNavigate } from 'react-router-dom';
 export const FormContext = createContext();
 import { z } from 'zod';
+import { PAYMENT_MODES } from '../Constants';
 
 // Helpers (mirroring CreateOrder helpers where relevant)
 const getTodaysDate = () => {
@@ -31,7 +32,7 @@ const getPickupTime = () => {
   return `${hourString}:${minute}`;
 };
 
-const PAY_MODES = ['COD', 'Pre-paid', 'topay'];
+const PAY_MODES = Object.values(PAYMENT_MODES);
 const ADDRESS_TYPES = ['home', 'office'];
 const SHIPPING_TYPES = ['Surface', 'Express'];
 

@@ -34,6 +34,7 @@ import { DOMESTIC_SHIPMENT_REPORT_STATUS_ENUMS } from "@/Constants";
 import TrackingShareDialog from './TrackingShareDialog'; // Ensure this path is correct relative to NDR.jsx
 import { useSearchParams } from "react-router-dom";
 import downloadShipmentPodService from "../services/shipmentServices/downloadShipmentPodService";
+import { PAYMENT_MODES } from "../Constants";
 
 const API_URL = import.meta.env.VITE_APP_API_URL;
 
@@ -631,7 +632,7 @@ const Listing = () => {
       field: 'Shipment Details', headerName: 'Shipment Details', width: 280,
       renderCell: (params) => (
         <Box sx={{ display: 'flex', flexDirection: 'column', whiteSpace: 'normal', lineHeight: 1.3, justifyContent: 'center', height: 130 }}>
-          <div>Pay Method: {params.row.pay_method} {params.row.pay_method === "COD" ? ` - ₹${parseInt(params.row.cod_amount)}` : ''}</div>
+          <div>Pay Method: {params.row.pay_method} {params.row.pay_method === PAYMENT_MODES.COD ? ` - ₹${parseInt(params.row.cod_amount)}` : ''}</div>
           <div>{`${params.row.service_name}${params.row.public_vendor_service_name ? ` - ${params.row.public_vendor_service_name}` : ''}`}</div>
           <div>AWB: {params.row.awb}</div>
           <div>Order ID: {params.row.ord_id}</div>
@@ -1126,9 +1127,9 @@ const OrderDetailsDialog = ({ isOpen, onClose, orderId, shipment }) => {
                   </Box>
                   <Box>
                     <Typography variant="caption" color="text.secondary" fontWeight="600" display="block">Payment Mode</Typography>
-                    <Typography variant="body2" fontWeight="700" color={shipment.pay_method === "COD" ? "error.main" : "success.main"} sx={{ fontSize: { xs: '0.8rem', sm: '0.875rem' } }}>
+                    <Typography variant="body2" fontWeight="700" color={shipment.pay_method === PAYMENT_MODES.COD ? "error.main" : "success.main"} sx={{ fontSize: { xs: '0.8rem', sm: '0.875rem' } }}>
                       {shipment.pay_method}
-                      {shipment.pay_method === "COD" && <span> (₹{parseInt(shipment.cod_amount)})</span>}
+                      {shipment.pay_method === PAYMENT_MODES.COD && <span> (₹{parseInt(shipment.cod_amount)})</span>}
                     </Typography>
                   </Box>
                   <Box>

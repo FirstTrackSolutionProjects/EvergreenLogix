@@ -860,7 +860,7 @@ const [items, setItems] = useState([
 //                       origin: shipment.pin,
 //                       dest: "110037",
 //                       weight: docket.docket_weight,
-//                       payMode: "Pre-paid",
+//                       payMode: "PREPAID",
 //                       codAmount: 0,
 //                       length: docket.length,
 //                       breadth: docket.breadth,
