@@ -40,7 +40,7 @@ import getB2CBulkShipmentPriceStatusService from "@/services/bulkServices/get_ba
 import shipB2CBulkShipmentService from "@/services/bulkServices/ship_batch.bulk.service";
 import getShipB2CBulkShipmentStatusService from "@/services/bulkServices/get_ship_batch_status.bulk.service";
 import { PDFDocument } from "pdf-lib";
-import { PAYMENT_MODES } from "../Constants";
+import { PAYMENT_MODES } from "../Constants/enums";
 
 const API_URL = import.meta.env.VITE_APP_API_URL
 
@@ -2441,7 +2441,7 @@ const Listing = ({ step, setStep }) => {
           <Box sx={{ whiteSpace: 'normal', lineHeight: 1.5, display: 'flex', flexDirection: 'column', justifyContent: 'center', height: 80 }}>
             {isShipped ? (
               <>
-                <div>Pay Method: {params.row.pay_method} {params.row.pay_method === PAYMENT_MODES.CODOD ? ` - ₹${parseInt(params.row.cod_amount)}` : ''}</div>
+                <div>Pay Method: {params.row.pay_method} {params.row.pay_method === PAYMENT_MODES.COD ? ` - ₹${parseInt(params.row.cod_amount)}` : ''}</div>
                 <div>{`${params.row.service_name}${params.row.public_vendor_service_name ? ` - ${params.row.public_vendor_service_name}` : ''}`}</div>
                 {params.row.awb && <div>AWB: {params.row.awb}</div>}
                 {params.row.lrn && <div>LRN: {params.row.lrn}</div>}
