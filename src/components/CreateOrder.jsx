@@ -13,7 +13,7 @@ import {
   uploadInvoiceToS3PostService,
   getInvoiceAutoFillStatusService,
 } from '../services/invoiceAutoFillServices/invoiceAutoFillService';
-import { PAYMENT_MODES } from '../Constants';
+import { PAYMENT_MODES } from '../Constants/enums';
 const API_URL = import.meta.env.VITE_APP_API_URL
 
 const getTodaysDate = () => {

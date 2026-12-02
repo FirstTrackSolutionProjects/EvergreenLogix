@@ -1,5 +1,5 @@
 import z from "zod";
-import { PAYMENT_MODES } from ".";
+import { PAYMENT_MODES } from "./enums";
 
 const COLUMN_NAME_TO_EXCEL_MAP = Object.freeze({
   CUSTOMER_REF: 'Customer Reference Number',
