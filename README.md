@@ -1,5 +1,4 @@
-# 📦 Shopy Courier
-
+# 📦 Evergreen Logix
 > A modern, responsive courier and logistics web application built with React, Vite, and Tailwind CSS.
 
 [![React](https://img.shields.io/badge/React-19.2.0-61DAFB?logo=react)](https://reactjs.org/)
@@ -26,9 +25,9 @@
 
 ## 🚀 Overview
 
-**Shopy Courier** is a comprehensive courier and logistics platform that connects businesses and individuals with reliable shipping solutions. The application features a modern, responsive design with a seamless user experience across all devices.
+**Evergreen Logix** is a comprehensive courier and logistics platform that connects businesses and individuals with reliable shipping solutions. The application features a modern, responsive design with a seamless user experience across all devices.
 
-From tracking shipments in real-time to calculating shipping costs, managing logistics, and providing transparent pricing — Shopy Courier brings everything you need into one intuitive interface.
+From tracking shipments in real-time to calculating shipping costs, managing logistics, and providing transparent pricing — Evergreen Logix brings everything you need into one intuitive interface.
 
 ## ✨ Features
 
@@ -282,7 +281,7 @@ This project uses **Tailwind CSS 4** for styling with custom additions:
 
 This project is proprietary and confidential. Unauthorized copying, distribution, or use is strictly prohibited.
 
-© 2026 Shopy Courier. Developed by First Track Solution Technologies. All rights reserved.
+© 2026 Evergreen Logix. Developed by First Track Solution Technologies. All rights reserved.
 
 ## 📞 Contact
 
