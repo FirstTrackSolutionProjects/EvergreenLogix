@@ -1624,7 +1624,7 @@ const Pagination = ({ currentPage, totalPages, onPageChange }) => {
         <button
           key={idx}
           onClick={() => page.number !== '...' && onPageChange(page.number)}
-          className={`min-w-[30px] px-2 sm:px-3 py-1 rounded-md text-xs sm:text-sm ${page.number === '...' ? 'cursor-default'
+          className={`min-w-7.5 px-2 sm:px-3 py-1 rounded-md text-xs sm:text-sm ${page.number === '...' ? 'cursor-default'
             : page.isCurrent ? 'bg-blue-500 text-white'
               : 'bg-white hover:bg-gray-100 border'
             }`}
@@ -1650,9 +1650,9 @@ const Modal = ({ isOpen, onClose, children }) => {
   if (!isOpen) return null;
 
   return (
-    <div className="fixed inset-0 z-[999] flex items-center justify-center">
+    <div className="fixed inset-0 z-999 flex items-center justify-center">
       <div className="fixed inset-0 bg-black/50" onClick={onClose}></div>
-      <div className="relative z-[1000] bg-white rounded-lg w-[95%] max-w-4xl max-h-[90vh] overflow-y-auto p-4">
+      <div className="relative z-1000 bg-white rounded-lg w-[95%] max-w-4xl max-h-[90vh] overflow-y-auto p-4">
         {children}
       </div>
     </div>
@@ -1851,7 +1851,7 @@ const OrderDetailsDialog = ({ isOpen, onClose, orderId, shipment }) => {
                 PACKAGES ({boxes.length})
               </Typography>
               <Paper variant="outlined" sx={{ overflowX: 'auto', borderRadius: 2, border: '1px solid #E5E7EB' }}>
-                <table className="w-full text-left border-collapse min-w-[500px]">
+                <table className="w-full text-left border-collapse min-w-125">
                   <thead>
                     <tr className="bg-gray-50 border-b border-gray-200">
                       <th className="p-3 sm:p-4 font-bold text-gray-600 text-[10px] uppercase tracking-widest">Box #</th>
@@ -1880,7 +1880,7 @@ const OrderDetailsDialog = ({ isOpen, onClose, orderId, shipment }) => {
                 ITEM DETAILS
               </Typography>
               <Paper variant="outlined" sx={{ overflowX: 'auto', borderRadius: 2, border: '1px solid #E5E7EB' }}>
-                <table className="w-full text-left border-collapse min-w-[500px]">
+                <table className="w-full text-left border-collapse min-w-125">
                   <thead>
                     <tr className="bg-gray-50 border-b border-gray-200">
                       <th className="p-3 sm:p-4 font-bold text-gray-600 text-[10px] uppercase tracking-widest">Box #</th>

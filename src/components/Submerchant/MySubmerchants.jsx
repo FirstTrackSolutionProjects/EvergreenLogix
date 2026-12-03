@@ -205,7 +205,7 @@ const MySubmerchants = () => {
                 onSuccess={() => setRefreshIndex((v) => v + 1)}
             />
             <div className="py-16 w-full h-full flex flex-col items-center overflow-x-hidden overflow-y-auto">
-                <div className='w-full max-w-[1200px] px-6 flex flex-col items-stretch space-y-6'>
+                <div className='w-full max-w-300 px-6 flex flex-col items-stretch space-y-6'>
                     <div className='w-full flex items-center justify-between'>
                         <div className='text-3xl font-medium text-black'>My Submerchants</div>
                         <button

@@ -21,13 +21,13 @@ const About = () => {
   return (
     <div className="min-h-screen">
       {/* Hero */}
-      <section className="relative h-[300px] md:h-[400px] overflow-hidden">
+      <section className="relative h-75 md:h-100 overflow-hidden">
         <img
           src="https://images.unsplash.com/photo-1509395176047-4a66953fd231?auto=format&fit=crop&w=1920&q=80"
           alt="About Us - Evergreen Logix"
           className="w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-emerald-900/80 to-emerald-800/60 flex items-center justify-center">
+        <div className="absolute inset-0 bg-linear-to-r from-emerald-900/80 to-emerald-800/60 flex items-center justify-center">
           <div className="text-center px-4">
             <span className="inline-block px-4 py-1.5 bg-white/20 backdrop-blur-sm rounded-full text-white/90 text-sm font-medium mb-4 border border-white/20">
               About Us
@@ -66,7 +66,7 @@ const About = () => {
             </div>
             <div className="grid grid-cols-2 gap-4">
               {stats.map((stat, i) => (
-                <div key={i} className="bg-gradient-to-br from-emerald-50 to-white p-6 rounded-xl text-center border border-gray-100 shadow-sm">
+                <div key={i} className="bg-linear-to-br from-emerald-50 to-white p-6 rounded-xl text-center border border-gray-100 shadow-sm">
                   <div className="w-12 h-12 bg-emerald-100 rounded-full flex items-center justify-center mx-auto mb-3">
                     <stat.icon className="w-6 h-6 text-emerald-600" />
                   </div>
@@ -109,7 +109,7 @@ const About = () => {
               },
             ].map((item, i) => (
               <div key={i} className="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 p-8 text-center border border-gray-100 hover:-translate-y-2">
-                <div className="w-16 h-16 bg-gradient-to-br from-emerald-400 to-emerald-600 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                <div className="w-16 h-16 bg-linear-to-br from-emerald-400 to-emerald-600 rounded-2xl flex items-center justify-center mx-auto mb-4">
                   <item.icon className="w-8 h-8 text-white" />
                 </div>
                 <h3 className="font-bold text-xl mb-3 text-gray-900">{item.title}</h3>
@@ -147,7 +147,7 @@ const About = () => {
       </section>
 
       {/* CTA */}
-      <section className="bg-gradient-to-br from-emerald-600 to-emerald-800 text-white py-20 text-center">
+      <section className="bg-linear-to-br from-emerald-600 to-emerald-800 text-white py-20 text-center">
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">Let's Connect!</h2>
           <p className="text-lg md:text-xl text-white/90 mb-8 max-w-2xl mx-auto">

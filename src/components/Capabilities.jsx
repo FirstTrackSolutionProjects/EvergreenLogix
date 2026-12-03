@@ -66,7 +66,7 @@ const Capabilities = () => {
                 key={index}
                 className="group relative bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-500 border border-gray-100 hover:-translate-y-2"
               >
-                <div className={`w-14 h-14 rounded-xl bg-gradient-to-r ${capability.color} p-3 mb-6 group-hover:scale-110 transition-transform duration-300`}>
+                <div className={`w-14 h-14 rounded-xl bg-linear-to-r ${capability.color} p-3 mb-6 group-hover:scale-110 transition-transform duration-300`}>
                   <Icon className="w-8 h-8 text-white" />
                 </div>
                 <h3 className="text-xl font-bold mb-3 text-gray-900 group-hover:text-emerald-600 transition-colors">
@@ -75,7 +75,7 @@ const Capabilities = () => {
                 <p className="text-gray-600 leading-relaxed">
                   {capability.description}
                 </p>
-                <div className="absolute inset-0 rounded-2xl bg-gradient-to-r from-emerald-500/0 to-emerald-500/0 group-hover:from-emerald-500/5 group-hover:to-emerald-500/5 transition-all duration-500 pointer-events-none" />
+                <div className="absolute inset-0 rounded-2xl bg-linear-to-r from-emerald-500/0 to-emerald-500/0 group-hover:from-emerald-500/5 group-hover:to-emerald-500/5 transition-all duration-500 pointer-events-none" />
               </div>
             );
           })}

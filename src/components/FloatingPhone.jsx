@@ -12,7 +12,7 @@ const FloatingPhone = () => {
     >
       <div className="relative">
         <div className="absolute inset-0 bg-emerald-400 rounded-full animate-ping opacity-75"></div>
-        <div className="relative bg-gradient-to-br from-emerald-500 to-teal-600 text-white p-4 rounded-full shadow-2xl hover:shadow-emerald-500/30 transition-all duration-300 hover:scale-110">
+        <div className="relative bg-linear-to-br from-emerald-500 to-teal-600 text-white p-4 rounded-full shadow-2xl hover:shadow-emerald-500/30 transition-all duration-300 hover:scale-110">
           <Phone className="w-6 h-6" />
         </div>
         <span className="absolute -top-1 -right-1 w-3 h-3 bg-green-400 rounded-full border-2 border-white animate-pulse"></span>

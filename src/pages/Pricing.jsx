@@ -43,9 +43,9 @@ const ComparePrices = ({ method, boxes, status, origin, dest, payMode, codAmount
           <h2 className="text-3xl font-bold text-gray-800">CHOOSE YOUR SERVICE</h2>
           <button onClick={onClose} className="text-gray-500 hover:text-gray-700 text-3xl font-light leading-none transition-colors duration-200" aria-label="Close">&times;</button>
         </div>
-        <div className="flex-grow overflow-y-auto p-6 space-y-4">
+        <div className="grow overflow-y-auto p-6 space-y-4">
           {loading && (
-            <div className="flex justify-center items-center h-full min-h-[100px] text-gray-600">
+            <div className="flex justify-center items-center h-full min-h-25 text-gray-600">
               <svg className="animate-spin -ml-1 mr-3 h-5 w-5 text-gray-500" fill="none" viewBox="0 0 24 24">
                 <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4" />
                 <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z" />
@@ -255,7 +255,7 @@ const Pricing = () => {
       )}
     <div className="min-h-screen bg-gray-50">
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-emerald-600 via-emerald-700 to-emerald-800 py-24 text-center text-white overflow-hidden">
+      <section className="relative bg-linear-to-br from-emerald-600 via-emerald-700 to-emerald-800 py-24 text-center text-white overflow-hidden">
         <div className="absolute inset-0 opacity-10">
           <div className="absolute top-0 right-0 w-96 h-96 bg-emerald-400 rounded-full blur-3xl" />
           <div className="absolute bottom-0 left-0 w-96 h-96 bg-emerald-300 rounded-full blur-3xl" />
@@ -285,7 +285,7 @@ const Pricing = () => {
                   {/* Basic Details */}
                   <div>
                     <h3 className="text-lg font-semibold text-gray-900 mb-4 flex items-center gap-2">
-                      <span className="w-1 h-6 bg-gradient-to-b from-emerald-500 to-emerald-600 rounded-full"></span>
+                      <span className="w-1 h-6 bg-linear-to-b from-emerald-500 to-emerald-600 rounded-full"></span>
                       Shipment Details
                     </h3>
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -371,7 +371,7 @@ const Pricing = () => {
                   <div>
                     <div className="flex items-center justify-between mb-4">
                       <h3 className="text-lg font-semibold text-gray-900 flex items-center gap-2">
-                        <span className="w-1 h-6 bg-gradient-to-b from-emerald-500 to-emerald-600 rounded-full"></span>
+                        <span className="w-1 h-6 bg-linear-to-b from-emerald-500 to-emerald-600 rounded-full"></span>
                         Package Dimensions
                       </h3>
                       <span className="text-sm text-gray-500">
@@ -417,7 +417,7 @@ const Pricing = () => {
                     </button>
                     <button
                       type="submit"
-                      className="flex items-center justify-center gap-2 bg-gradient-to-r from-emerald-500 to-emerald-600 text-white px-10 py-3 rounded-xl font-semibold hover:shadow-lg hover:shadow-emerald-500/30 transition-all duration-200 hover:scale-[1.02] flex-1"
+                      className="flex items-center justify-center gap-2 bg-linear-to-r from-emerald-500 to-emerald-600 text-white px-10 py-3 rounded-xl font-semibold hover:shadow-lg hover:shadow-emerald-500/30 transition-all duration-200 hover:scale-[1.02] flex-1"
                     >
                       <Calculator className="w-5 h-5" />
                       Calculate Shipping Cost
@@ -430,7 +430,7 @@ const Pricing = () => {
 
             {/* Sidebar - Takes 1/3 of space */}
             <div className="lg:col-span-1">
-              <div className="bg-gradient-to-br from-emerald-500 to-emerald-700 rounded-3xl p-8 text-white sticky top-24 shadow-2xl">
+              <div className="bg-linear-to-br from-emerald-500 to-emerald-700 rounded-3xl p-8 text-white sticky top-24 shadow-2xl">
                 <div className="text-center mb-8">
                   <div className="inline-flex items-center justify-center w-20 h-20 bg-white/20 rounded-2xl mb-4 backdrop-blur-sm">
                     <span className="text-4xl">📦</span>
@@ -449,7 +449,7 @@ const Pricing = () => {
                     "24/7 customer support",
                   ].map((item, i) => (
                     <li key={i} className="flex items-start gap-3 text-sm">
-                      <Check className="w-5 h-5 text-white flex-shrink-0 mt-0.5" />
+                      <Check className="w-5 h-5 text-white shrink-0 mt-0.5" />
                       <span>{item}</span>
                     </li>
                   ))}
@@ -484,7 +484,7 @@ const Pricing = () => {
       </section>
 
       {/* FAQ CTA */}
-      <section className="bg-gradient-to-br from-emerald-600 to-emerald-800 text-white py-20 text-center">
+      <section className="bg-linear-to-br from-emerald-600 to-emerald-800 text-white py-20 text-center">
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-3xl md:text-4xl font-bold mb-4 drop-shadow-md">
             Have Questions About Pricing?

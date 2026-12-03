@@ -196,11 +196,11 @@ const Register = () => {
   };
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-emerald-50 via-white to-sky-50 px-4 py-10">
+    <div className="min-h-screen flex items-center justify-center bg-linear-to-br from-emerald-50 via-white to-sky-50 px-4 py-10">
       <div className="w-full max-w-md">
         {/* Brand Header */}
         <div className="text-center mb-8">
-          <div className="inline-flex items-center justify-center w-20 h-20 bg-gradient-to-br from-emerald-500 to-emerald-700 rounded-2xl shadow-xl mb-4">
+          <div className="inline-flex items-center justify-center w-20 h-20 bg-linear-to-br from-emerald-500 to-emerald-700 rounded-2xl shadow-xl mb-4">
             <img src="/Logo.png" alt="Evergreen Logix" className="w-12 h-12" />
           </div>
           <h1 className="text-3xl font-bold text-gray-900">Create Account</h1>
@@ -413,7 +413,7 @@ const Register = () => {
               className={`w-full py-3 rounded-lg font-semibold transition-all duration-200 flex items-center justify-center gap-2 ${
                 otpSent && !formData.otp
                   ? "bg-gray-300 text-gray-500 cursor-not-allowed"
-                  : "bg-gradient-to-r from-emerald-500 to-emerald-600 text-white hover:shadow-lg hover:shadow-emerald-500/30 hover:scale-[1.02] active:scale-[0.98]"
+                  : "bg-linear-to-r from-emerald-500 to-emerald-600 text-white hover:shadow-lg hover:shadow-emerald-500/30 hover:scale-[1.02] active:scale-[0.98]"
               }`}
             >
               Create Account

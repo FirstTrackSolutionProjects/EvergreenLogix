@@ -25,7 +25,7 @@ const ShippingCalculator = () => {
   };
 
   return (
-    <section className="py-24 bg-gradient-to-br from-gray-50 to-emerald-50/30">
+    <section className="py-24 bg-linear-to-br from-gray-50 to-emerald-50/30">
       <div className="max-w-6xl mx-auto px-4">
         <div className="text-center mb-12">
           <span className="inline-block px-4 py-1.5 bg-emerald-100 text-emerald-700 rounded-full text-sm font-semibold mb-4">
@@ -44,7 +44,7 @@ const ShippingCalculator = () => {
             {/* Basic Details */}
             <div>
               <h3 className="text-lg font-semibold text-gray-900 mb-4 flex items-center gap-2">
-                <div className="w-1 h-6 bg-gradient-to-b from-emerald-500 to-emerald-600 rounded-full" />
+                <div className="w-1 h-6 bg-linear-to-b from-emerald-500 to-emerald-600 rounded-full" />
                 Shipment Details
               </h3>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -155,7 +155,7 @@ const ShippingCalculator = () => {
             <div>
               <div className="flex items-center justify-between mb-4">
                 <h3 className="text-lg font-semibold text-gray-900 flex items-center gap-2">
-                  <div className="w-1 h-6 bg-gradient-to-b from-emerald-500 to-emerald-600 rounded-full" />
+                  <div className="w-1 h-6 bg-linear-to-b from-emerald-500 to-emerald-600 rounded-full" />
                   Package Dimensions
                 </h3>
                 <span className="text-sm text-gray-500">{boxes.length} box{boxes.length > 1 ? 'es' : ''}</span>
@@ -240,7 +240,7 @@ const ShippingCalculator = () => {
               </button>
               <button
                 type="submit"
-                className="flex items-center justify-center gap-2 bg-gradient-to-r from-emerald-500 to-emerald-600 text-white px-10 py-3 rounded-xl font-semibold hover:shadow-lg hover:shadow-emerald-500/30 transition-all duration-200 hover:scale-[1.02] flex-1"
+                className="flex items-center justify-center gap-2 bg-linear-to-r from-emerald-500 to-emerald-600 text-white px-10 py-3 rounded-xl font-semibold hover:shadow-lg hover:shadow-emerald-500/30 transition-all duration-200 hover:scale-[1.02] flex-1"
               >
                 <Calculator className="w-5 h-5" />
                 Calculate Shipping Cost

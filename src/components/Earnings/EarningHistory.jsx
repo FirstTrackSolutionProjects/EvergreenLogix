@@ -52,7 +52,7 @@ const Pagination = ({ currentPage, totalPages, onPageChange }) => {
         <button
           key={idx}
           onClick={() => page.number !== '...' && onPageChange(page.number)}
-          className={`min-w-[30px] px-2 sm:px-3 py-1 rounded-md text-xs sm:text-sm ${
+          className={`min-w-7.5 px-2 sm:px-3 py-1 rounded-md text-xs sm:text-sm ${
             page.number === '...'
               ? 'cursor-default'
               : page.isCurrent

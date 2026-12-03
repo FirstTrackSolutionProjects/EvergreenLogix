@@ -196,7 +196,7 @@ const ManageForm = ({ shipment }) => {
         <div className="text-3xl font-medium text-center my-8">Update Shipping Details</div>
         <form action="" onSubmit={handleSubmit}>
           <div className="w-full flex mb-2 flex-wrap ">
-            <div className="flex-1 mx-2 mb-2 min-w-[300px] space-y-2">
+            <div className="flex-1 mx-2 mb-2 min-w-75 space-y-2">
               <label htmlFor="wid">Pickup Warehouse Name</label>
               <select required
                 className="w-full border py-2 px-4 rounded-3xl"
@@ -219,7 +219,7 @@ const ManageForm = ({ shipment }) => {
           </div>
 
           <div className="w-full flex mb-2 flex-wrap ">
-            <div className="flex-1 mx-2 mb-2 min-w-[300px] space-y-2">
+            <div className="flex-1 mx-2 mb-2 min-w-75 space-y-2">
               <label htmlFor="contents">Contents</label>
               <input required
                 className="w-full border py-2 px-4 rounded-3xl"
@@ -231,7 +231,7 @@ const ManageForm = ({ shipment }) => {
                 onChange={handleChange}
               />
             </div>
-            <div className="flex-1 mx-2 mb-2 min-w-[300px] space-y-2">
+            <div className="flex-1 mx-2 mb-2 min-w-75 space-y-2">
               <label htmlFor="serviceCode">Service</label>
               <select required
                 className="w-full border py-2 px-4 rounded-3xl"
@@ -255,7 +255,7 @@ const ManageForm = ({ shipment }) => {
             </div>
           </div>
           <div className="w-full flex mb-2 flex-wrap ">
-            <div className="flex-1 mx-2 mb-2 min-w-[300px] space-y-2">
+            <div className="flex-1 mx-2 mb-2 min-w-75 space-y-2">
               <label htmlFor="consigneeName">Consignee Name</label>
               <input required
                 className="w-full border py-2 px-4 rounded-3xl"
@@ -267,7 +267,7 @@ const ManageForm = ({ shipment }) => {
                 onChange={handleChange}
               />
             </div>
-            <div className="flex-1 mx-2 mb-2 min-w-[300px] space-y-2">
+            <div className="flex-1 mx-2 mb-2 min-w-75 space-y-2">
               <label htmlFor="consigneeCompany">Consignee Company</label>
               <input required
                 className="w-full border py-2 px-4 rounded-3xl"
@@ -282,7 +282,7 @@ const ManageForm = ({ shipment }) => {
 
           </div>
           <div className="w-full flex mb-2 flex-wrap ">
-            <div className="flex-1 mx-2 mb-2 max-w-[100px] space-y-2">
+            <div className="flex-1 mx-2 mb-2 max-w-25 space-y-2">
               <label htmlFor="countryCode">Country Code</label>
               <select required
                 className="w-full border py-2 px-4 rounded-3xl"
@@ -300,7 +300,7 @@ const ManageForm = ({ shipment }) => {
                 <option value="+44">+44</option>
               </select>
             </div>
-            <div className="flex-1 mx-2 mb-2 min-w-[300px] space-y-2">
+            <div className="flex-1 mx-2 mb-2 min-w-75 space-y-2">
               <label htmlFor="consigneeContact">Consignee Contact</label>
               <input required
                 className="w-full border py-2 px-4 rounded-3xl"
@@ -311,7 +311,7 @@ const ManageForm = ({ shipment }) => {
                 value={formData.consigneeContact}
                 onChange={handleChange}
               />
-              <div className="flex-1 mx-2 mb-2 min-w-[300px] space-y-2">
+              <div className="flex-1 mx-2 mb-2 min-w-75 space-y-2">
                 <label htmlFor="consigneeEmail">Consignee Email</label>
                 <input required
                   className="w-full border py-2 px-4 rounded-3xl"
@@ -328,7 +328,7 @@ const ManageForm = ({ shipment }) => {
           </div>
 
           <div className="w-full flex mb-2 flex-wrap ">
-            <div className="flex-1 mx-2 mb-2 min-w-[300px] space-y-2">
+            <div className="flex-1 mx-2 mb-2 min-w-75 space-y-2">
               <label htmlFor="consigneeAddress">Consignee Address</label>
               <input required
                 className="w-full border py-2 px-4 rounded-3xl"
@@ -344,7 +344,7 @@ const ManageForm = ({ shipment }) => {
 
 
           </div>
-          <div className="flex-1 mx-2 mb-2 min-w-[300px] space-y-2">
+          <div className="flex-1 mx-2 mb-2 min-w-75 space-y-2">
             <label htmlFor="consigneeAddress2">Consignee Address 2</label>
             <input required
               className="w-full border py-2 px-4 rounded-3xl"
@@ -356,7 +356,7 @@ const ManageForm = ({ shipment }) => {
               onChange={handleChange}
             />
           </div>
-          <div className="flex-1 mx-2 mb-2 min-w-[300px] space-y-2">
+          <div className="flex-1 mx-2 mb-2 min-w-75 space-y-2">
             <label htmlFor="consigneeAddress3">Consignee Address 3</label>
             <input required
               className="w-full border py-2 px-4 rounded-3xl"
@@ -369,7 +369,7 @@ const ManageForm = ({ shipment }) => {
             />
           </div>
           {/* <div className="w-full flex mb-2 flex-wrap ">
-          <div className="flex-1 mx-2 mb-2 min-w-[300px] space-y-2">
+          <div className="flex-1 mx-2 mb-2 min-w-75 space-y-2">
               <label htmlFor="addressType">Shipping Address Type</label>
               <select
                 className="w-full border py-2 px-4 rounded-3xl"
@@ -383,7 +383,7 @@ const ManageForm = ({ shipment }) => {
                 <option value="office">Office</option>
               </select>
             </div>
-            <div className="flex-1 mx-2 mb-2 min-w-[300px] space-y-2">
+            <div className="flex-1 mx-2 mb-2 min-w-75 space-y-2">
               <label htmlFor="addressType2">Alternate Shipping Address Type</label>
               <select
                 className="w-full border py-2 px-4 rounded-3xl"
@@ -401,7 +401,7 @@ const ManageForm = ({ shipment }) => {
           </div> */}
 
           <div className="w-full flex mb-2 flex-wrap ">
-            <div className="flex-1 mx-2 mb-2 min-w-[300px] space-y-2">
+            <div className="flex-1 mx-2 mb-2 min-w-75 space-y-2">
               <label htmlFor="consigneeZipCode">Consignee Zip Code</label>
               <input required
                 className="w-full border py-2 px-4 rounded-3xl"
@@ -413,7 +413,7 @@ const ManageForm = ({ shipment }) => {
                 onChange={handleChange}
               />
             </div>
-            <div className="flex-1 mx-2 mb-2 min-w-[300px] space-y-2">
+            <div className="flex-1 mx-2 mb-2 min-w-75 space-y-2">
               <label htmlFor="consigneeCity">Consignee City</label>
               <input required
                 className="w-full border py-2 px-4 rounded-3xl"
@@ -430,7 +430,7 @@ const ManageForm = ({ shipment }) => {
           </div>
 
           <div className="w-full flex mb-2 flex-wrap ">
-            <div className="flex-1 mx-2 mb-2 min-w-[300px] space-y-2">
+            <div className="flex-1 mx-2 mb-2 min-w-75 space-y-2">
               <label htmlFor="consigneeState">Consignee State</label>
               <input required
                 className="w-full border py-2 px-4 rounded-3xl"
@@ -442,7 +442,7 @@ const ManageForm = ({ shipment }) => {
                 onChange={handleChange}
               />
             </div>
-            <div className="flex-1 mx-2 mb-2 min-w-[300px] space-y-2">
+            <div className="flex-1 mx-2 mb-2 min-w-75 space-y-2">
               <label htmlFor="consigneeCountry">Consignee Country</label>
               <select required
                 className="w-full border py-2 px-4 rounded-3xl"
@@ -462,7 +462,7 @@ const ManageForm = ({ shipment }) => {
             </div>
           </div>
           <div className="w-full flex mb-2 flex-wrap ">
-            <div className="flex-1 mx-2 mb-2 min-w-[300px] space-y-2">
+            <div className="flex-1 mx-2 mb-2 min-w-75 space-y-2">
               <label htmlFor="shippingType">Shipment Type</label>
               <select required
                 className="w-full border py-2 px-4 rounded-3xl"
@@ -477,7 +477,7 @@ const ManageForm = ({ shipment }) => {
                 <option value="SAMPLE">SAMPLE</option>
               </select>
             </div>
-            <div className="flex-1 mx-2 mb-2 min-w-[300px] space-y-2">
+            <div className="flex-1 mx-2 mb-2 min-w-75 space-y-2">
               <label htmlFor="gst">Seller GST</label>
               <input
                 className="w-full border py-2 px-4 rounded-3xl"
@@ -489,7 +489,7 @@ const ManageForm = ({ shipment }) => {
                 onChange={handleChange}
               />
             </div>
-            <div className="flex-1 mx-2 mb-2 min-w-[300px] space-y-2">
+            <div className="flex-1 mx-2 mb-2 min-w-75 space-y-2">
               <label htmlFor="actual_weight">Actual Weight (in Kg)</label>
               <input required
                 className="w-full border py-2 px-4 rounded-3xl"
@@ -505,7 +505,7 @@ const ManageForm = ({ shipment }) => {
           </div>
           {dockets.map((docket, index) => (
             <div key={index} className="product-form flex flex-1 space-x-2 flex-wrap items-center">
-              <div className="flex-1 mx-2 mb-2 min-w-[150px] space-y-2">
+              <div className="flex-1 mx-2 mb-2 min-w-37.5 space-y-2">
                 <label>Box no.</label>
                 <input required
                   type="number"
@@ -519,7 +519,7 @@ const ManageForm = ({ shipment }) => {
                   style={{ marginLeft: '10px' }}
                 />
               </div>
-              <div className="flex-1 mx-2 mb-2 min-w-[150px] space-y-2">
+              <div className="flex-1 mx-2 mb-2 min-w-37.5 space-y-2">
                 <label>Docket Weight</label>
                 <input required
                   type="number"
@@ -532,7 +532,7 @@ const ManageForm = ({ shipment }) => {
                   style={{ marginLeft: '10px' }}
                 />
               </div>
-              <div className="flex-1 mx-2 mb-2 min-w-[150px] space-y-2">
+              <div className="flex-1 mx-2 mb-2 min-w-37.5 space-y-2">
                 <label>Length</label>
                 <input required
                   type="number"
@@ -545,7 +545,7 @@ const ManageForm = ({ shipment }) => {
                   style={{ marginLeft: '10px' }}
                 />
               </div>
-              <div className="flex-1 mx-2 mb-2 min-w-[150px] space-y-2">
+              <div className="flex-1 mx-2 mb-2 min-w-37.5 space-y-2">
                 <label>Breadth</label>
                 <input required
                   type="number"
@@ -558,7 +558,7 @@ const ManageForm = ({ shipment }) => {
                   style={{ marginLeft: '10px' }}
                 />
               </div>
-              <div className="flex-1 mx-2 mb-2 min-w-[150px] space-y-2">
+              <div className="flex-1 mx-2 mb-2 min-w-37.5 space-y-2">
                 <label>Height</label>
                 <input required
                   type="number"
@@ -578,7 +578,7 @@ const ManageForm = ({ shipment }) => {
           {items.map((item, index) => (
 
             <div key={index} className="product-form flex space-x-2 flex-wrap items-center">
-              <div className="flex-1 mx-2 mb-2 min-w-[150px] space-y-2">
+              <div className="flex-1 mx-2 mb-2 min-w-37.5 space-y-2">
                 <label htmlFor="hscode">HS Code</label>
                 <input
                   className="w-full border py-2 px-4 rounded-3xl"
@@ -590,7 +590,7 @@ const ManageForm = ({ shipment }) => {
                   onChange={(e) => handleItems(index, e)}
                 />
               </div>
-              <div className="flex-1 mx-2 mb-2 min-w-[100px] space-y-2">
+              <div className="flex-1 mx-2 mb-2 min-w-25 space-y-2">
                 <label htmlFor="box_no">Box no.</label>
                 <input required
                   className="w-full border py-2 px-4 rounded-3xl"
@@ -602,7 +602,7 @@ const ManageForm = ({ shipment }) => {
                   onChange={(e) => handleItems(index, e)}
                 />
               </div>
-              <div className="flex-1 mx-2 mb-2 min-w-[100px] space-y-2">
+              <div className="flex-1 mx-2 mb-2 min-w-25 space-y-2">
                 <label htmlFor="quantity">Quantity</label>
                 <input required
                   className="w-full border py-2 px-4 rounded-3xl"
@@ -615,7 +615,7 @@ const ManageForm = ({ shipment }) => {
                   onChange={(e) => handleItems(index, e)}
                 />
               </div>
-              <div className="flex-1 mx-2 mb-2 min-w-[100px] space-y-2">
+              <div className="flex-1 mx-2 mb-2 min-w-25 space-y-2">
                 <label htmlFor="rate">Rate per item</label>
                 <input required
                   className="w-full border py-2 px-4 rounded-3xl"
@@ -628,7 +628,7 @@ const ManageForm = ({ shipment }) => {
                   onChange={(e) => handleItems(index, e)}
                 />
               </div>
-              <div className="flex-1 mx-2 mb-2 min-w-[300px] space-y-2">
+              <div className="flex-1 mx-2 mb-2 min-w-75 space-y-2">
                 <label htmlFor="description">Description</label>
                 <input required
                   className="w-full border py-2 px-4 rounded-3xl"
@@ -640,7 +640,7 @@ const ManageForm = ({ shipment }) => {
                   onChange={(e) => handleItems(index, e)}
                 />
               </div>
-              <div className="flex-1 mx-2 mb-2 min-w-[100px] space-y-2">
+              <div className="flex-1 mx-2 mb-2 min-w-25 space-y-2">
                 <label htmlFor="unit">Unit</label>
                 <select required
                   className="w-full border py-2 px-4 rounded-3xl"
@@ -653,7 +653,7 @@ const ManageForm = ({ shipment }) => {
                   <option value="Pc">Pc</option>
                 </select>
               </div>
-              <div className="flex-1 mx-2 mb-2 min-w-[100px] space-y-2">
+              <div className="flex-1 mx-2 mb-2 min-w-25 space-y-2">
                 <label htmlFor="unit_weight">Unit Weight</label>
                 <input required
                   className="w-full border py-2 px-4 rounded-3xl"
@@ -666,7 +666,7 @@ const ManageForm = ({ shipment }) => {
                   onChange={(e) => handleItems(index, e)}
                 />
               </div>
-              <div className="flex-1 mx-2 mb-2 min-w-[100px] space-y-2">
+              <div className="flex-1 mx-2 mb-2 min-w-25 space-y-2">
                 <label htmlFor="igst_amount">IGST</label>
                 <input required
                   className="w-full border py-2 px-4 rounded-3xl"
@@ -687,7 +687,7 @@ const ManageForm = ({ shipment }) => {
           {/* <div className="w-full flex mb-2 flex-wrap "> */}
 
 
-          {/* <div className="flex-1 mx-2 mb-2 min-w-[300px] space-y-2">
+          {/* <div className="flex-1 mx-2 mb-2 min-w-75 space-y-2">
               <label htmlFor="price">Shipment Cost(As provided)</label>
               <input
                 className="w-full border py-2 px-4 rounded-3xl"
@@ -699,9 +699,9 @@ const ManageForm = ({ shipment }) => {
                 onChange={handleChange}
               />
             </div> */}
-          {/* <div className="flex-1 mx-2 mb-2 flex min-w-[300px] space-x-2">
+          {/* <div className="flex-1 mx-2 mb-2 flex min-w-75 space-x-2">
               
-              <div className="flex-1 mx-2 mb-2 min-w-[300px] space-y-2">
+              <div className="flex-1 mx-2 mb-2 min-w-75 space-y-2">
                 <label htmlFor="shippingType">Shipping Type</label>
                 <select
                 className="w-full border py-2 px-4 rounded-3xl"
@@ -1039,7 +1039,7 @@ const PickupRequest = ({ setPickup }) => {
             x
           </div>
           <form action="" onSubmit={handleSubmit}>
-            <div className="flex-1 mx-2 mb-2 min-w-[300px] space-y-2">
+            <div className="flex-1 mx-2 mb-2 min-w-75 space-y-2">
               <label htmlFor="wid">Pickup Warehouse Name</label>
               <select
                 className="w-full border py-2 px-4 rounded-3xl"
@@ -1058,7 +1058,7 @@ const PickupRequest = ({ setPickup }) => {
                 }
               </select>
             </div>
-            <div className="flex-1 mx-2 mb-2 min-w-[300px] space-y-2">
+            <div className="flex-1 mx-2 mb-2 min-w-75 space-y-2">
               <label htmlFor="pickDate">Pickup Date</label>
               <input
                 className="w-full border py-2 px-4 rounded-3xl"
@@ -1070,7 +1070,7 @@ const PickupRequest = ({ setPickup }) => {
                 onChange={handleChange}
               />
             </div>
-            <div className="flex-1 mx-2 mb-2 min-w-[300px] space-y-2">
+            <div className="flex-1 mx-2 mb-2 min-w-75 space-y-2">
               <label htmlFor="pickTime">Pickup Time</label>
               <input
                 className="w-full border py-2 px-4 rounded-3xl"
@@ -1082,7 +1082,7 @@ const PickupRequest = ({ setPickup }) => {
                 onChange={handleChange}
               />
             </div>
-            <div className="flex-1 mx-2 mb-2 min-w-[300px] space-y-2">
+            <div className="flex-1 mx-2 mb-2 min-w-75 space-y-2">
               <label htmlFor="packages">No of packages</label>
               <input
                 className="w-full border py-2 px-4 rounded-3xl"

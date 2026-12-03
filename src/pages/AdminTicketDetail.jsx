@@ -145,7 +145,7 @@ export default function AdminTicketDetail() {
                 </div>
 
                 {/* Conversation History */}
-                <div className="bg-gray-200 p-4 rounded-lg h-[400px] overflow-y-auto mb-4">
+                <div className="bg-gray-200 p-4 rounded-lg h-100 overflow-y-auto mb-4">
                     <h3 className="text-lg font-semibold mb-3 border-b border-gray-400 pb-2">Conversation History</h3>
                     {messages.length === 0 ? (
                         <p className="text-gray-500 text-center py-10">Start the conversation by sending a reply below.</p>

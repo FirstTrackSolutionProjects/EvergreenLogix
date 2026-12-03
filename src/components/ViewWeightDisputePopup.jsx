@@ -102,7 +102,7 @@ const ViewWeightDisputePopup = ({ open, onClose, disputeId }) => {
                             </div>
                             <div className="flex space-x-2">
                                 <div className="flex gap-1 w-full">
-                                    <div className="flex-[2]">
+                                    <div className="flex-2">
                                         <label htmlFor="weight" className="text-sm">Weight</label>
                                         <input key={index} id="weight" name="weight" type="text" disabled value={formData?.dispute_boxes?.[index]?.weight} className="rounded-lg py-1 px-2 w-full" />
                                     </div>
@@ -115,7 +115,7 @@ const ViewWeightDisputePopup = ({ open, onClose, disputeId }) => {
                                     </div>
                                 </div>
                                 <div className="flex gap-1 w-full">
-                                    <div className="flex-[2]">
+                                    <div className="flex-2">
                                         <label htmlFor="actual_weight" className="text-sm">Act. Wt.</label>
                                         <input disabled key={index} id="actual_weight" name="actual_weight" type="text" value={formData?.dispute_boxes?.[index]?.actual_weight} onChange={(e) => handleBoxChange(e, index)} className="rounded-lg py-1 px-2 w-full" />
                                     </div> 

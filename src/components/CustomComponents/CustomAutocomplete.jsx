@@ -121,7 +121,7 @@ export default function CustomAutocomplete({
 
       {/* Select Box */}
       <div
-        className={`min-h-10 px-3 bg-white flex items-center justify-between rounded-md cursor-pointer border-[1px] ${
+        className={`min-h-10 px-3 bg-white flex items-center justify-between rounded-md cursor-pointer border ${
           isOpen ? "border-blue-500" : "border-gray-400"
         }`}
         onClick={() => {
@@ -156,7 +156,7 @@ export default function CustomAutocomplete({
 
       {isOpen && (
         <div className="absolute z-10 bottom-0 w-full bg-white rounded-md mt-1 shadow-lg overflow-hidden">
-          <div className="bg-white border-[1px] border-gray-500 rounded-t-md px-3 py-2 font-semibold">
+          <div className="bg-white border border-gray-500 rounded-t-md px-3 py-2 font-semibold">
             <input
               type="text"
               placeholder="Search"

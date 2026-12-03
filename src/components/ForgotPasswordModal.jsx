@@ -69,28 +69,28 @@ const ForgotPasswordModal = ({onClose}) => {
             className="absolute top-2 right-6 z-50 text-gray-400 hover:text-gray-600 text-3xl"
             onClick={onClose}
           >
-            ×
+            x
           </button>
           <div className="w-full p-4 overflow-y-auto max-h-[80vh]">
           <div className='w-full p-8 flex flex-col items-center relative'>
         
         <div className='text-center text-3xl font-medium text-black mb-8'>Reset your password</div>
         <form action="" onSubmit={handleSubmit} className="w-full sm:w-auto flex px-3 flex-col mt-3 space-y-3 sm:space-y-5 text-black">
-            <TextField type="email" size="small" placeholder="Email Address" value={formData.email} onChange={handleChange} name="email" className="py-2 px-3 border-black rounded-xl flex-1 sm:w-[400px]" />
+            <TextField type="email" size="small" placeholder="Email Address" value={formData.email} onChange={handleChange} name="email" className="py-2 px-3 border-black rounded-xl flex-1 sm:w-100" />
             <div className='flex flex-1 space-x-2'>
-            <TextField type="text" size="small" placeholder="OTP" name="otp" value={formData.otp} onChange={handleChange} className="py-2 px-3 rounded-xl border-black w-[180px] sm:w-[284px]"/>
+            <TextField type="text" size="small" placeholder="OTP" name="otp" value={formData.otp} onChange={handleChange} className="py-2 px-3 rounded-xl border-black w-45 sm:w-71"/>
                 <Button type="button" onClick={handleOtp} disabled={!formData.email} variant="contained" sx={{fontSize: '10px', fontWeight:''}} >Request OTP</Button>
               </div>
               
               <div className='flex flex-1 space-x-1 justify-between'>
               <TextField type={showPassword?'text':'password'} InputProps={{
                 endAdornment: <Box className="h-4 cursor-pointer" onClick={()=>setShowPassword((prev)=>!prev)}>{!showPassword?<FaEye/>:<FaEyeSlash/>}</Box>
-              }} size="small" placeholder="New Password" name="newPassword" value={formData.newPassword} onChange={handleChange} className="border-black py-2 px-3 rounded-xl  w-full sm:w-[196px]"/>
+              }} size="small" placeholder="New Password" name="newPassword" value={formData.newPassword} onChange={handleChange} className="border-black py-2 px-3 rounded-xl  w-full sm:w-49"/>
               <TextField type={showConfirmPassword?'text':'password'} InputProps={{
                 endAdornment: <Box className="h-4 cursor-pointer" onClick={()=>setShowConfirmPassword((prev)=>!prev)}>{!showConfirmPassword?<FaEye/>:<FaEyeSlash/>}</Box>
-              }} size="small" placeholder="Confirm Password" name="confirmNewPassword" value={formData.confirmNewPassword} onChange={handleChange} className="py-2 border-black px-3 rounded-xl  w-full sm:w-[196px]"/>
+              }} size="small" placeholder="Confirm Password" name="confirmNewPassword" value={formData.confirmNewPassword} onChange={handleChange} className="py-2 border-black px-3 rounded-xl  w-full sm:w-49"/>
               </div>
-              <Button type="submit" variant="contained" className="py-2 px-3 rounded-xl  w-full sm:w-[400px] border border-black  hover:bg-red-300" >Change password</Button>
+              <Button type="submit" variant="contained" className="py-2 px-3 rounded-xl  w-full sm:w-100 border border-black  hover:bg-red-300" >Change password</Button>
             </form>
         </div>
           </div>
