@@ -248,7 +248,7 @@ const Pagination = ({ currentPage, totalPages, onPageChange }) => {
                 <button
                     key={idx}
                     onClick={() => p.n !== '...' && onPageChange(p.n)}
-                    className={`min-w-[32px] px-2 py-1 rounded text-sm ${p.n === '...' ? 'cursor-default' : p.isCurrent ? 'bg-blue-500 text-white' : 'bg-white hover:bg-gray-100 border'}`}
+                    className={`min-w-8 px-2 py-1 rounded text-sm ${p.n === '...' ? 'cursor-default' : p.isCurrent ? 'bg-blue-500 text-white' : 'bg-white hover:bg-gray-100 border'}`}
                     disabled={p.n === '...'}
                 >
                     {p.n}

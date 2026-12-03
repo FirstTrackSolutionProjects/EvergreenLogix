@@ -50,7 +50,7 @@ const FAQ = () => {
   return (
     <div className="bg-white min-h-screen">
       {/* Hero */}
-      <section className="relative bg-gradient-to-br from-emerald-600 to-emerald-800 py-24 text-center text-white">
+      <section className="relative bg-linear-to-br from-emerald-600 to-emerald-800 py-24 text-center text-white">
         <div className="max-w-4xl mx-auto px-4">
           <span className="inline-block px-4 py-1.5 bg-white/20 backdrop-blur-sm rounded-full text-white/90 text-sm font-medium mb-4 border border-white/20">
             Help Center
@@ -112,7 +112,7 @@ const FAQ = () => {
               >
                 <div className="flex justify-between items-center gap-4">
                   <div className="flex items-start gap-3">
-                    <HelpCircle className={`w-6 h-6 flex-shrink-0 mt-0.5 ${
+                    <HelpCircle className={`w-6 h-6 shrink-0 mt-0.5 ${
                       active === i ? "text-emerald-600" : "text-gray-400"
                     }`} />
                     <h3 className={`font-semibold text-lg md:text-xl ${
@@ -121,7 +121,7 @@ const FAQ = () => {
                       {item.q}
                     </h3>
                   </div>
-                  <span className={`flex-shrink-0 transition-all duration-300 ${
+                  <span className={`shrink-0 transition-all duration-300 ${
                     active === i ? "text-emerald-600" : "text-gray-400"
                   }`}>
                     {active === i ? <Minus size={24} /> : <Plus size={24} />}
@@ -142,7 +142,7 @@ const FAQ = () => {
       </section>
 
       {/* Still Have Questions */}
-      <section className="bg-gradient-to-br from-emerald-600 to-emerald-800 text-white py-20 text-center px-4">
+      <section className="bg-linear-to-br from-emerald-600 to-emerald-800 text-white py-20 text-center px-4">
         <div className="max-w-4xl mx-auto">
           <div className="inline-block p-4 bg-white/20 backdrop-blur-sm rounded-full mb-6">
             <MessageCircle className="w-10 h-10 text-white" />

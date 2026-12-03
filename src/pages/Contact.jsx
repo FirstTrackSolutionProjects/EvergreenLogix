@@ -92,7 +92,7 @@ const Contact = () => {
           backgroundImage: "url('/images/contact-bg.jpg')",
         }}
       >
-        <div className="absolute inset-0 bg-gradient-to-r from-emerald-900/80 to-emerald-800/60" />
+        <div className="absolute inset-0 bg-linear-to-r from-emerald-900/80 to-emerald-800/60" />
 
         <div className="relative text-center px-4">
           <span className="inline-block px-4 py-1.5 bg-white/20 backdrop-blur-sm rounded-full text-white/90 text-sm font-medium mb-4 border border-white/20">
@@ -220,7 +220,7 @@ const Contact = () => {
                 <button
                   type="submit"
                   disabled={loading}
-                  className="w-full bg-gradient-to-r from-emerald-500 to-emerald-600 text-white py-3 rounded-lg font-semibold hover:shadow-lg hover:shadow-emerald-500/30 transition-all duration-200 hover:scale-[1.02] flex items-center justify-center gap-2 disabled:opacity-60 disabled:cursor-not-allowed disabled:hover:scale-100"
+                  className="w-full bg-linear-to-r from-emerald-500 to-emerald-600 text-white py-3 rounded-lg font-semibold hover:shadow-lg hover:shadow-emerald-500/30 transition-all duration-200 hover:scale-[1.02] flex items-center justify-center gap-2 disabled:opacity-60 disabled:cursor-not-allowed disabled:hover:scale-100"
                 >
                   {loading ? "Sending..." : "Send Message"}
 
@@ -234,7 +234,7 @@ const Contact = () => {
             <div className="lg:col-span-2 space-y-6">
 
               {/* Contact Card */}
-              <div className="bg-gradient-to-br from-emerald-500 to-emerald-700 rounded-2xl p-6 md:p-8 text-white shadow-lg">
+              <div className="bg-linear-to-br from-emerald-500 to-emerald-700 rounded-2xl p-6 md:p-8 text-white shadow-lg">
 
                 <h3 className="text-xl font-bold mb-6">
                   Contact Information
@@ -244,7 +244,7 @@ const Contact = () => {
 
                   {/* Address */}
                   <div className="flex items-start gap-3">
-                    <MapPin className="w-5 h-5 text-white/80 flex-shrink-0 mt-0.5" />
+                    <MapPin className="w-5 h-5 text-white/80 shrink-0 mt-0.5" />
 
                     <span className="text-sm leading-relaxed">
                       Office No. 110, Bharat Chambars,
@@ -255,7 +255,7 @@ const Contact = () => {
 
                   {/* Phone */}
                   <div className="flex items-center gap-3">
-                    <Phone className="w-5 h-5 text-white/80 flex-shrink-0" />
+                    <Phone className="w-5 h-5 text-white/80 shrink-0" />
 
                     <a
                       href="tel:+918530470626"
@@ -267,7 +267,7 @@ const Contact = () => {
 
                   {/* Email */}
                   <div className="flex items-center gap-3">
-                    <Mail className="w-5 h-5 text-white/80 flex-shrink-0" />
+                    <Mail className="w-5 h-5 text-white/80 shrink-0" />
 
                     <a
                       href="mailto:info@evergreenlogix.com"
@@ -279,7 +279,7 @@ const Contact = () => {
 
                   {/* Support */}
                   <div className="flex items-center gap-3">
-                    <Clock className="w-5 h-5 text-white/80 flex-shrink-0" />
+                    <Clock className="w-5 h-5 text-white/80 shrink-0" />
 
                     <span className="text-sm">
                       24/7 Support Available

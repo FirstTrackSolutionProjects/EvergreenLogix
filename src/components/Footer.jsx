@@ -167,7 +167,7 @@ const Footer = () => {
       {/* Back to Top Button */}
       <button
         onClick={scrollToTop}
-        className="absolute -top-5 left-1/2 -translate-x-1/2 bg-gradient-to-r from-emerald-400 to-emerald-600 text-white p-3 rounded-full shadow-2xl hover:shadow-emerald-500/30 transition-all duration-300 hover:scale-110"
+        className="absolute -top-5 left-1/2 -translate-x-1/2 bg-linear-to-r from-emerald-400 to-emerald-600 text-white p-3 rounded-full shadow-2xl hover:shadow-emerald-500/30 transition-all duration-300 hover:scale-110"
         aria-label="Back to top"
       >
         <ArrowUp className="w-5 h-5" />
@@ -203,7 +203,7 @@ const Footer = () => {
             </h3>
             <div className="space-y-4 text-gray-400 text-sm">
               <div className="flex items-start gap-3">
-                <MapPin className="w-5 h-5 text-emerald-400 flex-shrink-0 mt-0.5" />
+                <MapPin className="w-5 h-5 text-emerald-400 shrink-0 mt-0.5" />
                 <span>
                   Office No. 110, Bharat Chambars, Baroda Street Back Side
                   Masjid Bundar East, Mumbai- 400009

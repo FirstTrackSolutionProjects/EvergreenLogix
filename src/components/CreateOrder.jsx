@@ -503,7 +503,7 @@ const FullDetails = () => {
       
       <form onSubmit={handleSubmit(onSubmit)} className="space-y-8">
         {/* Auto-Fill from Invoice Card */}
-        <div className="bg-gradient-to-r from-blue-50 to-indigo-50 p-6 rounded-xl shadow-sm border border-blue-200">
+        <div className="bg-linear-to-r from-blue-50 to-indigo-50 p-6 rounded-xl shadow-sm border border-blue-200">
           <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
             <div>
               <h2 className="text-lg font-semibold text-blue-700 flex items-center gap-2">
@@ -980,11 +980,11 @@ const FullDetails = () => {
           </div>
 
           <div className="mt-6 flex flex-wrap gap-6 items-center">
-            <div className="flex items-center space-x-3 p-4 bg-orange-50 rounded-lg flex-1 min-w-[250px]">
+            <div className="flex items-center space-x-3 p-4 bg-orange-50 rounded-lg flex-1 min-w-62.5">
               <input className="w-5 h-5 text-orange-600 rounded border-gray-300" type="checkbox" id="insurance" {...register("insurance")} />
               <label className="text-sm font-medium text-gray-700 cursor-pointer" htmlFor="insurance">Add Insurance for this shipment</label>
             </div>
-            <div className="flex items-center space-x-3 p-4 bg-purple-50 rounded-lg flex-1 min-w-[250px]">
+            <div className="flex items-center space-x-3 p-4 bg-purple-50 rounded-lg flex-1 min-w-62.5">
               <input className="w-5 h-5 text-purple-600 rounded border-gray-300" type="checkbox" id="isB2B" {...register("isB2B", {
                 onChange: (e) => {
                   if (!e.target.checked && hasMultipleBoxes(watch('boxes'))) {

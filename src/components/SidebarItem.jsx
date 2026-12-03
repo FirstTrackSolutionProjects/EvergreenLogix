@@ -44,8 +44,8 @@ const SidebarItem = ({ item, setShowRecharge, toggleSidebar = () => {}, sidebarE
                 className={`cursor-pointer px-4 w-full h-12 ${isCurrentMenu ? 'bg-[#22c55e]' : 'bg-transparent'} text-white focus:outline-none transition-all duration-200 hover:bg-white/10 relative flex items-center ${sidebarExpanded ? 'justify-start' : 'justify-center'} group`}
             >
                 {isCurrentMenu && <div className="absolute left-0 top-0 bottom-0 w-1 bg-white shadow-[0_0_8px_#fff]" />}
-                <div className={`flex items-center justify-center flex-shrink-0 ${sidebarExpanded ? 'w-6 mr-3' : 'w-10'}`}>
-                    {item.icon && typeof item.icon !== 'string' && <item.icon size={24} className={`flex-shrink-0 transition-colors duration-200 ${isCurrentMenu ? 'text-white' : 'text-gray-400 group-hover:text-white'}`} />}
+                <div className={`flex items-center justify-center shrink-0 ${sidebarExpanded ? 'w-6 mr-3' : 'w-10'}`}>
+                    {item.icon && typeof item.icon !== 'string' && <item.icon size={24} className={`shrink-0 transition-colors duration-200 ${isCurrentMenu ? 'text-white' : 'text-gray-400 group-hover:text-white'}`} />}
                 </div>
                 
                 {sidebarExpanded && <span className={`text-sm font-medium whitespace-nowrap transition-all duration-200 ${isCurrentMenu ? 'text-white' : 'text-gray-300 group-hover:text-white'}`}>{item.name}</span>}

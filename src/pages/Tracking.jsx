@@ -59,7 +59,7 @@ const Tracking = () => {
   return (
     <div className="min-h-screen bg-gray-50">
       {/* Hero */}
-      <section className="relative bg-gradient-to-br from-emerald-600 to-emerald-800 py-24 text-center text-white">
+      <section className="relative bg-linear-to-br from-emerald-600 to-emerald-800 py-24 text-center text-white">
         <div className="max-w-4xl mx-auto px-4">
           <span className="inline-block px-4 py-1.5 bg-white/20 backdrop-blur-sm rounded-full text-white/90 text-sm font-medium mb-4 border border-white/20">
             Track Your Shipment
@@ -92,7 +92,7 @@ const Tracking = () => {
               <button
                 type="submit"
                 disabled={isTracking || !API_URL}
-                className="flex items-center gap-2 px-8 py-4 bg-gradient-to-r from-emerald-500 to-emerald-600 text-white font-semibold rounded-xl hover:shadow-lg hover:shadow-emerald-500/30 transition-all duration-200 hover:scale-[1.02] disabled:opacity-50 disabled:cursor-not-allowed w-full sm:w-auto justify-center"
+                className="flex items-center gap-2 px-8 py-4 bg-linear-to-r from-emerald-500 to-emerald-600 text-white font-semibold rounded-xl hover:shadow-lg hover:shadow-emerald-500/30 transition-all duration-200 hover:scale-[1.02] disabled:opacity-50 disabled:cursor-not-allowed w-full sm:w-auto justify-center"
               >
                 {isTracking ? (
                   <>
@@ -195,7 +195,7 @@ const Tracking = () => {
       </section>
 
       {/* CTA */}
-      <section className="bg-gradient-to-br from-emerald-600 to-emerald-800 text-white py-20 text-center">
+      <section className="bg-linear-to-br from-emerald-600 to-emerald-800 text-white py-20 text-center">
         <h2 className="text-3xl md:text-4xl font-bold mb-4 drop-shadow-md">Need Help?</h2>
         <p className="max-w-2xl mx-auto mb-8 text-base md:text-lg text-white/90">
           Our support team is here to assist you 24/7.

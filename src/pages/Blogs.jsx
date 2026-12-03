@@ -89,7 +89,7 @@ const Blogs = () => {
   return (
     <div className="min-h-screen bg-gray-50">
       {/* Hero */}
-      <section className="relative bg-gradient-to-br from-emerald-600 to-emerald-800 py-24 text-center text-white">
+      <section className="relative bg-linear-to-br from-emerald-600 to-emerald-800 py-24 text-center text-white">
         <div className="max-w-4xl mx-auto px-4">
           <span className="inline-block px-4 py-1.5 bg-white/20 backdrop-blur-sm rounded-full text-white/90 text-sm font-medium mb-4 border border-white/20">
             Our Blog
@@ -167,7 +167,7 @@ const Blogs = () => {
                         {post.category}
                       </span>
                     </div>
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                    <div className="absolute inset-0 bg-linear-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                   </div>
 
                   {/* Content */}
@@ -231,7 +231,7 @@ const Blogs = () => {
               placeholder="Enter your email"
               className="flex-1 px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:ring-2 focus:ring-emerald-500 focus:border-transparent outline-none transition-all duration-200"
             />
-            <button className="px-8 py-3 bg-gradient-to-r from-emerald-500 to-emerald-600 text-white font-semibold rounded-xl hover:shadow-lg hover:shadow-emerald-500/30 transition-all duration-200 hover:scale-[1.02]">
+            <button className="px-8 py-3 bg-linear-to-r from-emerald-500 to-emerald-600 text-white font-semibold rounded-xl hover:shadow-lg hover:shadow-emerald-500/30 transition-all duration-200 hover:scale-[1.02]">
               Subscribe
             </button>
           </form>
@@ -239,7 +239,7 @@ const Blogs = () => {
       </section>
 
       {/* CTA */}
-      <section className="bg-gradient-to-br from-emerald-600 to-emerald-800 text-white py-20 text-center">
+      <section className="bg-linear-to-br from-emerald-600 to-emerald-800 text-white py-20 text-center">
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-3xl md:text-4xl font-bold mb-4 drop-shadow-md">
             Have Questions About Logistics?

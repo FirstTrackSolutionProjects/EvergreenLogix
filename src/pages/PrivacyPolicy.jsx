@@ -51,7 +51,7 @@ const PrivacyPolicy = () => {
   return (
     <div className="bg-white min-h-screen">
       {/* Hero */}
-      <section className="relative bg-gradient-to-br from-emerald-600 to-emerald-800 py-24 text-center text-white">
+      <section className="relative bg-linear-to-br from-emerald-600 to-emerald-800 py-24 text-center text-white">
         <div className="max-w-4xl mx-auto px-4">
           <span className="inline-block px-4 py-1.5 bg-white/20 backdrop-blur-sm rounded-full text-white/90 text-sm font-medium mb-4 border border-white/20">
             Privacy
@@ -67,7 +67,7 @@ const PrivacyPolicy = () => {
 
       {/* Content */}
       <div className="max-w-4xl mx-auto px-6 py-16">
-        <div className="bg-gradient-to-br from-emerald-50 to-white rounded-3xl p-8 md:p-12 border border-gray-100 shadow-sm">
+        <div className="bg-linear-to-br from-emerald-50 to-white rounded-3xl p-8 md:p-12 border border-gray-100 shadow-sm">
           <p className="text-gray-700 leading-relaxed text-lg mb-8 text-center border-b border-gray-200 pb-8">
             At <strong>Evergreen Logix</strong>, we value your trust and are committed
             to protecting your privacy. This Privacy Policy explains how we collect,
@@ -81,7 +81,7 @@ const PrivacyPolicy = () => {
               return (
                 <div key={index} className="group">
                   <div className="flex items-start gap-4">
-                    <div className="flex-shrink-0 w-12 h-12 bg-emerald-100 rounded-xl flex items-center justify-center group-hover:bg-emerald-500 transition-colors duration-300">
+                    <div className="shrink-0 w-12 h-12 bg-emerald-100 rounded-xl flex items-center justify-center group-hover:bg-emerald-500 transition-colors duration-300">
                       <Icon className="w-6 h-6 text-emerald-600 group-hover:text-white transition-colors duration-300" />
                     </div>
                     <div className="flex-1">
@@ -118,7 +118,7 @@ const PrivacyPolicy = () => {
       </div>
 
       {/* CTA */}
-      <section className="bg-gradient-to-br from-emerald-600 to-emerald-800 text-white py-20 text-center px-4">
+      <section className="bg-linear-to-br from-emerald-600 to-emerald-800 text-white py-20 text-center px-4">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold mb-4 drop-shadow-md">
             Need More Information?

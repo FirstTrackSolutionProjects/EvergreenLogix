@@ -24,9 +24,9 @@ const BUCKET_URL = import.meta.env.VITE_APP_BUCKET_URL || "";
 const Modal = ({ isOpen, onClose, children }) => {
   if (!isOpen) return null;
   return (
-    <div className="fixed inset-0 z-[999] flex items-center justify-center">
+    <div className="fixed inset-0 z-999 flex items-center justify-center">
       <div className="fixed inset-0 bg-black/50" onClick={onClose}></div>
-      <div className="relative z-[1000] bg-white rounded-lg w-[95%] max-w-6xl max-h-[90vh] overflow-y-auto p-4">
+      <div className="relative z-1000 bg-white rounded-lg w-[95%] max-w-6xl max-h-[90vh] overflow-y-auto p-4">
         {children}
       </div>
     </div>
@@ -1631,7 +1631,7 @@ const Pagination = ({ currentPage, totalPages, onPageChange }) => {
         <button
           key={idx}
           onClick={() => page.number !== '...' && onPageChange(page.number)}
-          className={`min-w-[30px] px-2 sm:px-3 py-1 rounded-md text-xs sm:text-sm ${
+          className={`min-w-7.5 px-2 sm:px-3 py-1 rounded-md text-xs sm:text-sm ${
             page.number === '...' ? 'cursor-default' 
             : page.isCurrent ? 'bg-red-500 text-white' 
             : 'bg-white hover:bg-gray-100 border'

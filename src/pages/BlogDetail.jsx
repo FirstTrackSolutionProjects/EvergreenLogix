@@ -355,13 +355,13 @@ const BlogDetail = () => {
   return (
     <div className="min-h-screen bg-white">
       {/* Hero */}
-      <div className="relative h-[400px] md:h-[500px] overflow-hidden">
+      <div className="relative h-100 md:h-125 overflow-hidden">
         <img
           src={post.image}
           alt={post.title}
           className="w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent" />
+        <div className="absolute inset-0 bg-linear-to-t from-black/80 via-black/40 to-transparent" />
         <div className="absolute bottom-0 left-0 right-0 p-8 md:p-12 text-white">
           <div className="max-w-4xl mx-auto">
             <div className="flex flex-wrap items-center gap-3 mb-4">
@@ -416,7 +416,7 @@ const BlogDetail = () => {
                 <ul key={index} className="space-y-2 mb-6">
                   {block.items.map((item, i) => (
                     <li key={i} className="flex items-start gap-3 text-gray-700">
-                      <span className="w-2 h-2 bg-emerald-500 rounded-full mt-2.5 flex-shrink-0" />
+                      <span className="w-2 h-2 bg-emerald-500 rounded-full mt-2.5 shrink-0" />
                       <span>{item}</span>
                     </li>
                   ))}
@@ -449,7 +449,7 @@ const BlogDetail = () => {
       </div>
 
       {/* CTA */}
-      <section className="bg-gradient-to-br from-emerald-600 to-emerald-800 text-white py-16">
+      <section className="bg-linear-to-br from-emerald-600 to-emerald-800 text-white py-16">
         <div className="max-w-4xl mx-auto px-4 text-center">
           <h2 className="text-2xl md:text-3xl font-bold mb-4">
             Ready to Transform Your Logistics?

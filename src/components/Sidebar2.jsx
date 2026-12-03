@@ -32,7 +32,7 @@ const Sidebar2 = () => {
         {/* Menu button (Icon) - visible only below md screens */}
         <button
           onClick={toggleSidebar}
-          className="md:hidden p-2.5 fixed top-[65px] left-3 text-white hover:text-red-500 hover:bg-white transition-colors duration-200 z-[40] bg-red-500 rounded-xl shadow-lg backdrop-blur-md border border-white/10"
+          className="md:hidden p-2.5 fixed top-16.25 left-3 text-white hover:text-red-500 hover:bg-white transition-colors duration-200 z-40 bg-red-500 rounded-xl shadow-lg backdrop-blur-md border border-white/10"
           aria-label="Open sidebar menu"
         >
           {isOpen ? <FaTimes className="h-6 w-6" /> : <FaBars className="h-6 w-6" />}
@@ -41,14 +41,14 @@ const Sidebar2 = () => {
         {/* Backdrop for mobile */}
         {isOpen && (
           <div
-            className="fixed inset-0 bg-black/60 z-[45] md:hidden backdrop-blur-[2px]"
+            className="fixed inset-0 bg-black/60 z-45 md:hidden backdrop-blur-[2px]"
             onClick={toggleSidebar}
           />
         )}
 
         {/* Sidebar for md screen */}
         <div
-          className={`${isSidebarHovered ? 'w-[250px] min-w-[250px]' : 'w-[72px] min-w-[72px]'} md:block hidden h-full relative bg-[#0f172a] overflow-y-auto overflow-x-hidden transition-all duration-300 scrollbar-thin scrollbar-thumb-gray-700 scrollbar-track-transparent`}
+          className={`${isSidebarHovered ? 'w-62.5 min-w-62.5' : 'w-18 min-w-18'} md:block hidden h-full relative bg-[#0f172a] overflow-y-auto overflow-x-hidden transition-all duration-300 scrollbar-thin scrollbar-thumb-gray-700 scrollbar-track-transparent`}
           onMouseEnter={() => setIsSidebarHovered(true)}
           onMouseLeave={() => setIsSidebarHovered(false)}
         >
@@ -63,12 +63,12 @@ const Sidebar2 = () => {
         </div>
         {/* Sidebar for below md screen */}
         <div
-          className={`fixed top-0 left-0 z-50 h-[calc(100%-60px)] bg-[#0f172a] overflow-y-auto overflow-x-hidden transition-all duration-300 ${isOpen ? 'w-[280px] shadow-2xl' : 'w-0'}`}
+          className={`fixed top-0 left-0 z-50 h-[calc(100%-60px)] bg-[#0f172a] overflow-y-auto overflow-x-hidden transition-all duration-300 ${isOpen ? 'w-70 shadow-2xl' : 'w-0'}`}
         >
           {/* Branding for Mobile Sidebar */}
           {isOpen && (
             <div className="flex items-center px-6 py-6 border-b border-gray-800/50 mb-2">
-              <img src="/Logo.png" alt="Logo" className="w-10 h-10 flex-shrink-0" />
+              <img src="/Logo.png" alt="Logo" className="w-10 h-10 shrink-0" />
               <span className="ml-3 text-lg font-extrabold text-white whitespace-nowrap">
                 Evergreen <span className="text-[#22c55e]">Logix</span>
               </span>

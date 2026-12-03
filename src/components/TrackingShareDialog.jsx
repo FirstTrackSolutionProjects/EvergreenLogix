@@ -231,7 +231,7 @@ const TrackingShareDialog = ({ isOpen, onClose, trackingData, report, isInternat
             </Box>
           ) : (
             <div className="relative">
-              <div className="absolute left-[22px] top-0 bottom-0 w-px bg-gray-200" />
+              <div className="absolute left-5.5 top-0 bottom-0 w-px bg-gray-200" />
               {events.slice().reverse().map((scan, index) => {
                 if (!scan) return null;
                 return <GenericTrackingShareCard key={index} scan={scan} />;

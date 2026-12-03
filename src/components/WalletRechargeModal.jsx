@@ -196,7 +196,7 @@ const WalletRechargeModal = ({onClose}) => {
     //Razorpay Integration Ends
   return (
     <div className='fixed inset-0 flex items-center justify-center z-50 bg-[rgba(0,0,0,0.5)]'>
-      <form className='relative mx-2 w-full sm:w-[500px] flex flex-col items-center bg-white rounded-2xl p-8 space-y-8'>
+      <form className='relative mx-2 w-full sm:w-125 flex flex-col items-center bg-white rounded-2xl p-8 space-y-8'>
       <div className='absolute right-6 hover:bg-blue-500 w-7 h-7 rounded-full flex items-center justify-center hover:text-white' onClick={onClose}>
           X
         </div>

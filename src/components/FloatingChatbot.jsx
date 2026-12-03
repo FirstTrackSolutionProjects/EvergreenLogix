@@ -467,7 +467,7 @@ const FloatingChatbot = () => {
         >
           <div className="relative">
             <div className="absolute inset-0 bg-emerald-400 rounded-full animate-ping opacity-75"></div>
-            <div className="relative bg-gradient-to-br from-emerald-400 to-emerald-600 text-white p-4 rounded-full shadow-2xl hover:shadow-emerald-500/30 transition-all duration-300 hover:scale-110">
+            <div className="relative bg-linear-to-br from-emerald-400 to-emerald-600 text-white p-4 rounded-full shadow-2xl hover:shadow-emerald-500/30 transition-all duration-300 hover:scale-110">
               <MessageCircle className="w-6 h-6" />
             </div>
             <span className="absolute -top-1 -right-1 w-3 h-3 bg-green-400 rounded-full border-2 border-white animate-pulse"></span>
@@ -478,12 +478,12 @@ const FloatingChatbot = () => {
       {/* Chatbot Window */}
       {isOpen && (
         <div
-          className={`fixed bottom-24 md:bottom-8 right-4 md:right-8 z-50 w-[90vw] md:w-[400px] bg-white rounded-2xl shadow-2xl border border-gray-100 transition-all duration-300 ${
-            isMinimized ? "h-[60px] overflow-hidden" : "h-[500px] md:h-[550px]"
+          className={`fixed bottom-24 md:bottom-8 right-4 md:right-8 z-50 w-[90vw] md:w-100 bg-white rounded-2xl shadow-2xl border border-gray-100 transition-all duration-300 ${
+            isMinimized ? "h-15 overflow-hidden" : "h-125 md:h-137.5"
           }`}
         >
           {/* Header */}
-          <div className="bg-gradient-to-r from-emerald-500 to-emerald-700 p-4 rounded-t-2xl flex items-center justify-between">
+          <div className="bg-linear-to-r from-emerald-500 to-emerald-700 p-4 rounded-t-2xl flex items-center justify-between">
             <div className="flex items-center gap-3">
               <div className="w-8 h-8 bg-white/20 rounded-full flex items-center justify-center">
                 <MessageCircle className="w-4 h-4 text-white" />
@@ -515,7 +515,7 @@ const FloatingChatbot = () => {
           {/* Messages */}
           {!isMinimized && (
             <>
-              <div className="flex-1 overflow-y-auto p-4 space-y-3 h-[340px] md:h-[380px] bg-gray-50">
+              <div className="flex-1 overflow-y-auto p-4 space-y-3 h-85 md:h-95 bg-gray-50">
                 {messages.map((msg) => (
                   <div
                     key={msg.id}
@@ -524,7 +524,7 @@ const FloatingChatbot = () => {
                     <div
                       className={`max-w-[85%] p-3 rounded-2xl ${
                         msg.type === "user"
-                          ? "bg-gradient-to-r from-emerald-500 to-emerald-600 text-white rounded-br-none"
+                          ? "bg-linear-to-r from-emerald-500 to-emerald-600 text-white rounded-br-none"
                           : "bg-white border border-gray-200 text-gray-800 rounded-bl-none shadow-sm"
                       }`}
                     >
@@ -561,19 +561,19 @@ const FloatingChatbot = () => {
               <div className="px-4 py-2 bg-gray-50 border-t border-gray-100 flex gap-2 overflow-x-auto">
                 <button
                   onClick={() => setInput("Track my shipment")}
-                  className="flex-shrink-0 text-xs bg-gray-200 hover:bg-gray-300 px-3 py-1 rounded-full transition-colors"
+                  className="shrink-0 text-xs bg-gray-200 hover:bg-gray-300 px-3 py-1 rounded-full transition-colors"
                 >
                   📦 Track
                 </button>
                 <button
                   onClick={() => setInput("Calculate shipping cost")}
-                  className="flex-shrink-0 text-xs bg-gray-200 hover:bg-gray-300 px-3 py-1 rounded-full transition-colors"
+                  className="shrink-0 text-xs bg-gray-200 hover:bg-gray-300 px-3 py-1 rounded-full transition-colors"
                 >
                   💰 Pricing
                 </button>
                 <button
                   onClick={() => setInput("Schedule a pickup")}
-                  className="flex-shrink-0 text-xs bg-gray-200 hover:bg-gray-300 px-3 py-1 rounded-full transition-colors"
+                  className="shrink-0 text-xs bg-gray-200 hover:bg-gray-300 px-3 py-1 rounded-full transition-colors"
                 >
                   🚚 Pickup
                 </button>
@@ -582,7 +582,7 @@ const FloatingChatbot = () => {
                     if (isAuthenticated) openTicketFlow();
                     else setInput("Raise a ticket");
                   }}
-                  className="flex-shrink-0 text-xs bg-gray-200 hover:bg-gray-300 px-3 py-1 rounded-full transition-colors"
+                  className="shrink-0 text-xs bg-gray-200 hover:bg-gray-300 px-3 py-1 rounded-full transition-colors"
                 >
                   🎫 Ticket
                 </button>
@@ -782,7 +782,7 @@ const FloatingChatbot = () => {
                     disabled={!input.trim()}
                     className={`p-2 rounded-xl transition-all ${
                       input.trim()
-                        ? "bg-gradient-to-r from-emerald-500 to-emerald-600 text-white hover:shadow-emerald-500/30 shadow-lg"
+                        ? "bg-linear-to-r from-emerald-500 to-emerald-600 text-white hover:shadow-emerald-500/30 shadow-lg"
                         : "bg-gray-200 text-gray-400 cursor-not-allowed"
                     }`}
                   >

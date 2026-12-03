@@ -55,7 +55,7 @@ const LoginForm = () => {
       <div className="py-5 flex flex-col justify-center items-center px-4">
         {/* Brand Header */}
         <div className="text-center mb-6">
-          <div className="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-br from-emerald-500 to-emerald-700 rounded-2xl shadow-xl mb-3">
+          <div className="inline-flex items-center justify-center w-16 h-16 bg-linear-to-br from-emerald-500 to-emerald-700 rounded-2xl shadow-xl mb-3">
             <img src="/Logo.png" alt="Evergreen Logix" className="w-10 h-10" />
           </div>
           <h1 className="text-2xl md:text-3xl font-bold text-gray-900">
@@ -136,7 +136,7 @@ const LoginForm = () => {
               {/* Submit Button */}
               <button
                 type="submit"
-                className="w-full bg-gradient-to-r from-emerald-500 to-emerald-600 text-white py-3 rounded-lg font-semibold hover:shadow-lg hover:shadow-emerald-500/30 transition-all duration-200 hover:scale-[1.02] active:scale-[0.98] flex items-center justify-center gap-2"
+                className="w-full bg-linear-to-r from-emerald-500 to-emerald-600 text-white py-3 rounded-lg font-semibold hover:shadow-lg hover:shadow-emerald-500/30 transition-all duration-200 hover:scale-[1.02] active:scale-[0.98] flex items-center justify-center gap-2"
               >
                 Sign in
                 <ArrowRight className="w-5 h-5" />

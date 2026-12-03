@@ -55,7 +55,7 @@ const ChangePassword = () => {
                 value={formData.oldPassword}
                 onChange={handleChange}
                 name="oldPassword"
-                className="py-2 px-3 rounded-xl w-full sm:w-[400px] pr-10" // Added pr-10 for icon space
+                className="py-2 px-3 rounded-xl w-full sm:w-100 pr-10" // Added pr-10 for icon space
             />
             <button
                 type="button"
@@ -72,7 +72,7 @@ const ChangePassword = () => {
                 name="newPassword"
                 value={formData.newPassword}
                 onChange={handleChange}
-                className="py-2 px-3 rounded-xl  w-full sm:w-[400px] pr-10" // Added pr-10 for icon space
+                className="py-2 px-3 rounded-xl  w-full sm:w-100 pr-10" // Added pr-10 for icon space
             />
             <button
                 type="button"
@@ -89,7 +89,7 @@ const ChangePassword = () => {
                 name="confirmNewPassword"
                 value={formData.confirmNewPassword}
                 onChange={handleChange}
-                className="py-2 px-3 rounded-xl  w-full sm:w-[400px] pr-10" // Added pr-10 for icon space
+                className="py-2 px-3 rounded-xl  w-full sm:w-100 pr-10" // Added pr-10 for icon space
             />
             <button
                 type="button"
@@ -99,7 +99,7 @@ const ChangePassword = () => {
                 {showConfirmNewPassword ? <FaEyeSlash /> : <FaEye />}
             </button>
           </div>
-          <button type="submit" className="py-2 px-3 rounded-xl  w-full sm:w-[400px] border border-black  hover:bg-[rgba(135,206,235,1)]">Change password</button>
+          <button type="submit" className="py-2 px-3 rounded-xl  w-full sm:w-100 border border-black  hover:bg-[rgba(135,206,235,1)]">Change password</button>
         </form>
       </div>
     </div>
